@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="სანდო ინფორმაცია, მზა სასწავლო ბარათები და ყოველდღიური დახმარება აუტიზმის სპექტრის მქონე ბავშვებისთვის, მშობლებისა და მასწავლებლებისთვის.">
+<meta property="og:title" content="ნაბიჯ-ნაბიჯ">
+<meta property="og:description" content="დამხმარე რესურსი აუტიზმის სპექტრის მქონე ბავშვებისა და მათი ოჯახებისთვის">
+<meta property="og:image" content="img/cover.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<title>ნაბიჯ-ნაბიჯ</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#13272e;--soft:#e4eef0;--peach:#f8e9e3;--sun:#f9f0d9;--main:#0f5563;--on:#fff;--card:#fff;--line:#8ba5ac;--bw:1px}
+:root.hc{--bg:#fff;--ink:#000;--soft:#fff;--peach:#fff;--sun:#fff;--main:#000;--card:#fff;--line:#000;--bw:3px}
+html{font-size:112.5%;scroll-padding-top:20px}html.t2{font-size:131%}html.t3{font-size:150%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Noto Sans Georgian","Sylfaen",sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.25;margin:0 0 .6em;font-weight:800;text-wrap:balance}h1{font-size:clamp(1.6rem,4.4vw,2.5rem)}h2{font-size:clamp(1.3rem,3vw,1.75rem)}h3{font-size:1.12rem}
+h1:focus{outline:none}p{margin:0 0 1em;max-width:62ch}ul{margin:0;padding-left:1.2em}li{margin-bottom:.5em}
+a{color:var(--main);text-underline-offset:4px}svg{display:block}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.soft{background:var(--soft)}.peach{background:var(--peach)}.sun{background:var(--sun)}
+.hc .band{border-top:3px solid #000}
+.g2,.g3{display:grid;gap:24px clamp(24px,4vw,56px);grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+button,.btn{font-family:inherit;font-size:1rem;font-weight:600;line-height:1.35;min-height:52px;padding:.65em 1.1em;border-radius:10px;border:2px solid var(--main);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5em;text-decoration:none}
+button:hover,.btn:hover{background:var(--soft)}
+.pri,button[aria-pressed=true]{background:var(--main);color:var(--on)}.pri:hover,button[aria-pressed=true]:hover{background:var(--ink);color:var(--on)}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px;border-radius:8px}
+input,textarea,select{font:inherit;width:100%;min-height:52px;padding:.6em .8em;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}label{font-weight:600;display:block;margin-bottom:.3em}
+.ic{width:1.5em;height:1.5em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.js .page{display:none}.js .page.on{display:block}[hidden]{display:none!important}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);padding:0;overflow:hidden}.head>.in{margin:0;max-width:none;padding-left:max(5vw,16px,calc((100vw - 1180px)/2));padding-block:clamp(36px,5vw,72px);padding-right:clamp(20px,3vw,48px);align-self:center}.head h1{max-width:15em}.head figure{margin:0;position:relative;min-height:380px}.head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}.head>.in{padding-bottom:28px}.head figure{min-height:0;aspect-ratio:16/10}}.hc .head figure{display:none}.hc .head{grid-template-columns:minmax(0,1fr)}
+.em{display:block;width:100%;aspect-ratio:1;background-size:1200% 1200%;background-repeat:no-repeat}
+.tiles{gap:22px}.tiles>div{padding:clamp(20px,3vw,34px);border-radius:16px;background:var(--card);border:1px solid #c9d8dc;box-shadow:0 8px 24px rgba(15,85,99,.07)}.tiles h2 .ic{color:var(--main)}.hc .tiles>div{border:3px solid #000}
+.strip{height:clamp(70px,10vw,150px);background:url(img/band.webp) center/cover}.hc .strip{display:none}
+.tiles h2 .em{width:64px;flex:none}
+.src{margin-top:28px}.src a{display:inline-block;padding:.35em 0;margin-right:1.2em}
+.still *,.still *::before{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<style>
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:9;background:var(--card);padding:.7em 1em}
+header{padding:14px max(5vw,16px);background:var(--bg)}
+header .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.5em;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;min-height:48px}
+nav ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:0}nav li{margin:0}
+nav a{display:flex;align-items:center;min-height:48px;padding:.3em .6em;border-radius:12px;color:var(--ink);font-weight:600;text-decoration:none}nav a:hover{background:var(--soft);text-decoration:underline}
+nav a[aria-current]{background:var(--main);color:var(--on)}
+#menuB{display:none}
+#panel{margin-top:12px;padding:18px;border-radius:18px;background:var(--sun);border:var(--bw) solid var(--line)}
+#panel .row+.row{margin-top:14px}#panel b{flex-basis:9rem}
+@media(max-width:860px){.js #menuB{display:inline-flex}.js nav:not(.open){display:none}nav ul{flex-direction:column}}
+</style>
+<a class="skip" href="#home" id="skip">პირდაპირ შინაარსზე გადასვლა</a>
+<header><div class="in">
+ <div class="top">
+  <a class="brand" href="#home"><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><path d="M2.0 2.0L23.0 2.0L23.0 10.0C23.0 11.0 24.3 10.6 25.1 9.8C28.2 8.1 28.2 16.9 25.1 15.2C24.3 14.4 23.0 14.0 23.0 15.0L23.0 23.0L15.0 23.0C14.0 23.0 14.4 21.7 15.2 20.9C16.9 17.8 8.1 17.8 9.8 20.9C10.6 21.7 11.0 23.0 10.0 23.0L2.0 23.0L2.0 2.0z" fill="#e0684a"/><path d="M23.0 2.0L44.0 2.0L44.0 23.0L36.0 23.0C35.0 23.0 35.4 24.3 36.2 25.1C37.9 28.2 29.1 28.2 30.8 25.1C31.6 24.3 32.0 23.0 31.0 23.0L23.0 23.0L23.0 15.0C23.0 14.0 24.3 14.4 25.1 15.2C28.2 16.9 28.2 8.1 25.1 9.8C24.3 10.6 23.0 11.0 23.0 10.0L23.0 2.0z" fill="#8fc1cf"/><path d="M2.0 23.0L10.0 23.0C11.0 23.0 10.6 21.7 9.8 20.9C8.1 17.8 16.9 17.8 15.2 20.9C14.4 21.7 14.0 23.0 15.0 23.0L23.0 23.0L23.0 31.0C23.0 32.0 21.7 31.6 20.9 30.8C17.8 29.1 17.8 37.9 20.9 36.2C21.7 35.4 23.0 35.0 23.0 36.0L23.0 44.0L2.0 44.0L2.0 23.0z" fill="#e9b03c"/><path d="M23.0 23.0L31.0 23.0C32.0 23.0 31.6 24.3 30.8 25.1C29.1 28.2 37.9 28.2 36.2 25.1C35.4 24.3 35.0 23.0 36.0 23.0L44.0 23.0L44.0 44.0L23.0 44.0L23.0 36.0C23.0 35.0 21.7 35.4 20.9 36.2C17.8 37.9 17.8 29.1 20.9 30.8C21.7 31.6 23.0 32.0 23.0 31.0L23.0 23.0z" fill="#0f5563"/></svg><span data-site="name">ნაბიჯ-ნაბიჯ</span></a>
+  <div class="row"><a class="btn pri" href="#ask"><svg class="ic" data-i="talk"></svg>ჰკითხე შუქურას</a><button id="menuB" aria-expanded="false" aria-controls="nav">მენიუ</button><button id="setB" aria-expanded="false" aria-controls="panel">ეკრანის მორგება</button></div>
+ </div>
+ <div id="panel" role="group" aria-label="ეკრანის მორგება" hidden>
+  <div class="row"><b id="tl">ტექსტის ზომა</b><button data-size="1">ჩვეულებრივი</button><button data-size="2">დიდი</button><button data-size="3">ძალიან დიდი</button></div>
+  <div class="row"><b>სხვა</b><button data-opt="hc">მაღალი კონტრასტი</button><button data-opt="still">ანიმაციის გარეშე</button><button data-opt="snd">ხმა ჩართულია</button></div>
+ </div>
+ <nav id="nav" aria-label="მთავარი მენიუ"><ul>
+  <li><a href="#home">მთავარი</a></li><li><a href="#about">აუტიზმის შესახებ</a></li><li><a href="#parents">მშობლებისთვის</a></li><li><a href="#kids">ბავშვებისთვის</a></li><li><a href="#teachers">მასწავლებლებისთვის</a></li><li><a href="#help">დახმარება</a></li><li><a href="#questions">კითხვები</a></li><li><a href="#contact">კონტაქტი</a></li>
+ </ul></nav>
+</div></header>
+
+<main id="main">
+<!-- ============ მთავარი ============ -->
+<section class="page on" id="p-home">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:#0f5563;color:#fff}.hero>.in{margin:0;max-width:none;padding-left:max(5vw,16px,calc((100vw - 1180px)/2));padding-block:clamp(40px,6vw,88px);padding-right:clamp(20px,3vw,52px);align-self:center}.hero h1{font-size:clamp(1.8rem,3.9vw,2.85rem)}.hero p{font-size:1.12rem;margin-bottom:1.6em}.hero figure{margin:0;position:relative;min-height:min(560px,68vh)}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero :focus-visible{outline-color:#fff}
+.wh{background:#fff;border-color:#fff;color:#0f5563}.gh{background:none;border-color:#fff;color:#fff}.gh:hover{color:#0f5563}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{min-height:0;aspect-ratio:5/4;order:-1}}.hc .hero{background:#000;grid-template-columns:minmax(0,1fr)}.hc .hero figure{display:none}
+.doors{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}.doors a{color:var(--ink);text-decoration:none;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid #c9d8dc;box-shadow:0 8px 24px rgba(15,85,99,.08)}.doors a:hover b{text-decoration:underline}.doors img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.doors span{display:block;padding:20px 22px 24px}.doors b{display:block;font-size:1.25rem;font-weight:800;margin-bottom:4px}.hc .doors a{border:3px solid #000}.hc .doors img{display:none}
+.duo{display:grid;gap:28px 56px;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));align-items:center}.duo img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block}.hc .duo img{display:none}
+</style>
+<div class="hero"><div class="in"><h1 tabindex="-1">ყოველი ბავშვი თავისებურად ხედავს სამყაროს</h1><p>სანდო ინფორმაცია, მზა სასწავლო მასალა და ყოველდღიური დახმარება აუტიზმის სპექტრის მქონე ბავშვებისთვის, მათი ოჯახებისა და მასწავლებლებისთვის.</p><div class="row"><a class="btn wh" href="#ask">ჰკითხეთ AI დამხმარეს</a><a class="btn gh" href="#help">იპოვეთ ცენტრი</a></div></div><figure><img src="img/hero.webp" alt="თეთრი და ფერადი ფაზლი, ერთი ნაჭერი თავის ადგილს უახლოვდება"></figure></div>
+<div class="band"><div class="in"><h2>ვისთვის არის ეს საიტი</h2><div class="doors"><a href="#parents"><img src="img/parents.webp" alt="" loading="lazy"><span><b>მშობლებისთვის</b>რჩევები კომუნიკაციაზე, ძილზე, კვებასა და გადატვირთვაზე</span></a><a href="#teachers"><img src="img/teachers.webp" alt="" loading="lazy"><span><b>მასწავლებლებისთვის</b>მზა ბარათები, მასალის მომზადება AI-ით და საერთო ბიბლიოთეკა</span></a><a href="#kids"><img src="img/kids.webp" alt="" loading="lazy"><span><b>ბავშვებისთვის</b>ემოციები, დღის განრიგი, საკომუნიკაციო ბარათები</span></a></div></div></div>
+<div class="band soft"><div class="in duo"><img src="img/ask.webp" alt="" loading="lazy"><div><h2>ჰკითხეთ შუქურას</h2><p>ეს არის ხელოვნური ინტელექტის დამხმარე. ის მარტივად პასუხობს კითხვებს აუტიზმის, სწავლებისა და ყოველდღიური დახმარების შესახებ.</p>
+<form id="hf"><label for="hq">თქვენი კითხვა</label><div class="row"><input id="hq" style="flex:1 1 14rem;width:auto" placeholder="როგორ მოვამზადო ბავშვი სკოლისთვის?" autocomplete="off"><button class="pri">კითხვა</button></div></form></div></div>
+<div class="band"><div class="in g2">
+<div><h2>თუ ახლა იწყებთ</h2><p>შესაძლოა, ცოტა ხნის წინ გაჩნდა კითხვები ან მიიღეთ დიაგნოზი. ყველაფრის ერთ დღეში გაგება საჭირო არ არის. დაიწყეთ ერთი ნაბიჯით.</p></div>
+<ul><li><a href="#about">გაიგეთ, რა არის აუტიზმის სპექტრი</a></li><li><a href="#parents">აირჩიეთ ერთი რჩევა და სცადეთ სახლში</a></li><li><a href="#help">მოძებნეთ ცენტრი თქვენს ქალაქში</a></li><li><a href="#breathing">ბავშვთან ერთად სცადეთ მშვიდი სუნთქვა</a></li></ul>
+</div></div>
+</section>
+
+<!-- ============ აუტიზმის შესახებ ============ -->
+<section class="page" id="p-about">
+<style>
+.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:20px 32px;margin:0;padding:0;list-style:none}.ages li{display:grid;grid-template-columns:5.2rem 1fr;gap:12px;align-items:start;border-top:3px solid var(--main);padding-top:12px}.ages b{font-size:1.9rem;line-height:1;font-weight:800}.ages b span{display:block;font-size:1rem;font-weight:400;margin-top:6px}
+.myth{border-top:var(--bw) solid var(--line);padding:18px 0;display:grid;gap:6px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}.myth p{margin:0}.myth b{display:block}
+</style>
+<div class="band soft head" ><div class="in"><h1 tabindex="-1">აუტიზმი განვითარების თავისებურებაა</h1><p>აუტიზმის სპექტრი თავის ტვინის განვითარებასთან დაკავშირებული მრავალფეროვანი მდგომარეობებია. ის გავლენას ახდენს იმაზე, როგორ ურთიერთობს ადამიანი, როგორ აღიქვამს ხმას, შუქსა თუ შეხებას და როგორ სწავლობს.</p><p>„სპექტრი“ ნიშნავს, რომ ყველა ადამიანი განსხვავებულია. ზოგი დამოუკიდებლად ცხოვრობს, ზოგს კი ყოველდღიური მხარდაჭერა სჭირდება. ეს საჭიროებები დროთა განმავლობაში იცვლება.</p><p>ჯანმრთელობის მსოფლიო ორგანიზაციის შეფასებით, 2021 წელს დაახლოებით <b>127 ადამიანიდან ერთს</b> ჰქონდა აუტიზმი.</p></div><figure><img src="img/about.webp" alt=""></figure></div>
+<div class="band"><div class="in"><h2>ადრეული ნიშნები, რომლებსაც ყურადღება უნდა მივაქციოთ</h2><p>ერთი ნიშანი დიაგნოზს არ ნიშნავს. ზოგ ბავშვს ეს ნიშნები აუტიზმის გარეშეც აქვს. თუ რამე გაწუხებთ, ესაუბრეთ პედიატრს.</p>
+<ul class="ages">
+<li><b>9<span>თვე</span></b>სახელის დაძახებაზე არ რეაგირებს; სახეზე ემოცია იშვიათად ეტყობა</li>
+<li><b>12<span>თვე</span></b>ჟესტებს თითქმის არ იყენებს, მაგალითად, ხელს არ გიქნევთ; მარტივ თამაშებში, როგორიცაა ტაში-ტაში, არ ერთვება</li>
+<li><b>15<span>თვე</span></b>არ გაჩვენებთ ნივთს, რომელიც მოსწონს</li>
+<li><b>18<span>თვე</span></b>საინტერესო რამეზე თითით არ მიგითითებთ</li>
+<li><b>2<span>წელი</span></b>ვერ ამჩნევს, როცა სხვას სტკივა ან წუხს</li>
+<li><b>3<span>წელი</span></b>სხვა ბავშვების თამაშს არ უერთდება</li></ul>
+</div></div>
+<div class="band sun"><div class="in g2"><div><h2>ასევე ხშირია</h2><ul><li>სათამაშოების მწკრივად დალაგება</li><li>სიტყვების ან ფრაზების მრავალჯერ გამეორება</li><li>ხელების ქნევა, რწევა ან ტრიალი</li><li>წუხილი მცირე ცვლილების გამო</li><li>უჩვეულო რეაქცია ხმაზე, სუნზე, გემოზე ან შეხებაზე</li></ul></div>
+<div><h2>როდის მივმართოთ სპეციალისტს</h2><p>მიმართეთ, როგორც კი კითხვა გაგიჩნდებათ. დალოდება საჭირო არ არის.</p><p><b>განსაკუთრებით მნიშვნელოვანია,</b> თუ ბავშვმა დაკარგა უნარი, რომელიც უკვე ჰქონდა, მაგალითად, შეწყვიტა ლაპარაკი.</p><p>აუტიზმს სისხლის ანალიზით ვერ ადგენენ. სპეციალისტი აკვირდება ბავშვის ქცევას და განვითარების ისტორიას. დაიწყეთ პედიატრით, რომელიც საჭიროებისას ბავშვთა ნევროლოგთან, ფსიქიატრთან ან ფსიქოლოგთან გაგგზავნით.</p></div></div></div>
+<div class="band"><div class="in"><h2>მითები და ფაქტები</h2><div id="myths"></div>
+<p class="src"><b>წყაროები:</b><br><a href="https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders">WHO: აუტიზმი</a><a href="https://www.cdc.gov/autism/signs-symptoms/index.html">CDC: ნიშნები</a><a href="https://www.cdc.gov/autism/diagnosis/">CDC: დიაგნოსტიკა</a><a href="https://www.nhs.uk/conditions/autism/signs/children/">NHS: ნიშნები ბავშვებში</a></p></div></div>
+</section>
+
+<!-- ============ მშობლებისთვის ============ -->
+<section class="page" id="p-parents">
+<div class="band peach head" ><div class="in"><h1 tabindex="-1">პატარა ცვლილებები, რომლებიც დღეს აადვილებს</h1><p>აირჩიეთ ერთი თემა და სცადეთ ერთი-ორი კვირა. რაც თქვენს შვილს არ უხდება, გვერდზე გადადეთ. თქვენ მას ყველაზე კარგად იცნობთ.</p></div><figure><img src="img/parents.webp" alt=""></figure></div>
+<div class="band"><div class="in g2 tiles" id="tips"></div></div>
+<div class="band soft"><div class="in"><h2>როცა ბავშვი გადაიტვირთა</h2><p>ძლიერი გადატვირთვა ჭირვეულობა არ არის. ამ დროს ბავშვი თავს ვერ აკონტროლებს და უსაფრთხოება სჭირდება.</p>
+<ol class="g3" style="padding-left:1.2em;margin:0"><li><b>შეამცირეთ შეგრძნებები.</b> ჩააქრეთ შუქი, გამორთეთ ხმა ან გადით წყნარ ადგილას.</li><li><b>ცოტა ილაპარაკეთ.</b> თქვით მოკლედ და ჩუმად: „აქ ვარ“.</li><li><b>დაიცავით სივრცე.</b> მოაშორეთ სახიფათო ნივთები. ჩაეხუტეთ მხოლოდ მაშინ, თუ ეს სიამოვნებს.</li><li><b>მიეცით დრო.</b> დამშვიდების შემდეგ დაასვენეთ. საუბარი მოგვიანებითაც შეიძლება.</li></ol>
+<p style="margin-top:20px">თუ ბავშვს ან სხვას საფრთხე ემუქრება, დარეკეთ <b>112</b>-ზე.</p></div></div>
+<div class="band"><div class="in g2"><div><h2>თქვენც გჭირდებათ ზრუნვა</h2><p>დაღლა, შიში ან ბრაზი არ ნიშნავს, რომ ცუდი მშობელი ხართ. ეს რთული გზაა და მისი მარტო გავლა საჭირო არ არის.</p></div><ul><li>სთხოვეთ ახლობელს კონკრეტული რამ, მაგალითად: „შაბათს ორი საათი დარჩი ბავშვთან“.</li><li>დაუკავშირდით სხვა მშობლებს. ადგილობრივმა ცენტრმა შეიძლება ჯგუფი გირჩიოთ.</li><li>დღეში ათი წუთი მხოლოდ თქვენთვის გამოყავით.</li><li>დრო დაუთმეთ და-ძმებსაც. მათაც აქვთ კითხვები.</li><li>თუ მძიმე განწყობა დიდხანს გრძელდება, ესაუბრეთ ექიმს ან ფსიქოლოგს.</li></ul></div>
+<div class="in"><p class="src"><b>წყაროები:</b><br><a href="https://www.nhs.uk/conditions/autism/supporting-an-autistic-child/">NHS: ბავშვის მხარდაჭერა</a><a href="https://www2.hse.ie/conditions/autism/how-to-help-your-autistic-child-with-day-to-day-life">HSE: ყოველდღიური ცხოვრება</a></p></div></div>
+</section>
+
+<!-- ============ ბავშვებისთვის ============ -->
+<section class="page" id="p-kids">
+<style>
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13.5rem),1fr));gap:12px}.pick a{display:flex;align-items:center;gap:12px;min-height:76px;padding:12px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none}.pick a[aria-current]{background:var(--main);color:var(--on)}.pick .em{width:48px;flex:none}
+.act{display:none}.act.on{display:block}
+.emo{display:grid;gap:28px 56px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}.emo .em{width:min(100%,320px);margin:auto}
+#opts{display:grid;gap:12px}#opts button{min-height:68px;font-size:1.2rem}#opts button:disabled{opacity:.55;border-style:dashed;cursor:default}#opts .ok{background:var(--main);color:var(--on);opacity:1!important;border-style:solid!important}
+#emoMsg{min-height:3.4em;margin:18px 0 8px;font-size:1.1rem;font-weight:600}
+#day{list-style:none;padding:0;margin:0;display:grid;gap:12px}#day li{margin:0;display:grid;grid-template-columns:auto 1fr auto;gap:10px 16px;align-items:center;padding:12px 14px;border-radius:18px;background:var(--card);border:2px solid var(--line)}#day li>.em{width:60px}#addList .em{width:34px}#day .nm{font-size:1.15rem;font-weight:600}#day .done{background:var(--soft)}#day .done .nm{text-decoration:line-through;text-decoration-thickness:2px}#day .row{gap:8px}#day .sq{width:52px;padding:0}
+@media(max-width:700px){#day .row{grid-column:1/-1}#day li{grid-template-columns:auto 1fr}}
+#say{min-height:200px;border-radius:14px;background:var(--card);border:3px solid var(--main);display:grid;place-items:center;align-content:center;gap:10px;text-align:center;padding:20px;font-size:clamp(1.5rem,5vw,2.4rem);font-weight:800;line-height:1.3;margin-bottom:20px}#say .em{width:130px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,11rem),1fr));gap:12px}#cards button{flex-direction:column;min-height:132px;padding:12px 8px}#cards .em{width:84px}
+.br{display:grid;place-items:center;text-align:center;gap:18px}.orb{width:min(74vw,340px);aspect-ratio:1;display:grid;place-items:center;position:relative}.orb i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 36% 28%,#f2fafb,#8fc1cf 55%,#4f96a8);box-shadow:0 24px 50px rgba(15,85,99,.25);transform:scale(.6)}.hc .orb i{background:#fff;border:5px solid #000}.orb.in4 i{transform:scale(1);transition:transform 4s ease-in-out}.orb.out6 i{transform:scale(.6);transition:transform 6s ease-in-out}.still .orb i{transform:scale(.9)!important}.orb span{position:relative;font-size:1.4rem;font-weight:800;color:#13272e}
+@media (prefers-reduced-motion:reduce){.orb i{transform:scale(.9)!important}}
+</style>
+<div class="band sun head"><div class="in"><h1 tabindex="-1">გამარჯობა! რას გავაკეთებთ?</h1><p>აირჩიე აქტივობა. ქულები და დრო არ ითვლება.</p></div><figure><img src="img/kids.webp" alt=""></figure></div>
+<div class="band" style="padding-bottom:0"><div class="in"><div class="pick"><a href="#emotions"><i class="em" data-e="1f603"></i>ემოციები</a><a href="#schedule"><i class="em" data-e="1f4c5"></i>ჩემი დღე</a><a href="#cards-say"><i class="em" data-e="1f4ac"></i>მინდა გითხრა</a><a href="#breathing"><i class="em" data-e="1f60c"></i>მშვიდი სუნთქვა</a></div></div></div>
+<div class="band"><div class="in">
+ <div class="act on" id="a-emotions"><h2>რას გრძნობს?</h2><div class="emo"><div id="face"></div><div><p id="clue"></p><div id="opts"></div><p id="emoMsg" role="status"></p><button class="pri" id="emoNext">შემდეგი სახე</button></div></div></div>
+ <div class="act" id="a-schedule"><h2>ჩემი დღე</h2><p>დაალაგე ბარათები. როცა რამეს გააკეთებ, დააჭირე „გავაკეთე“.</p><ol id="day"></ol><p id="dayMsg" role="status" style="margin-top:14px;font-weight:600"></p>
+  <h3>ბარათის დამატება</h3><div class="row" id="addList"></div>
+  <form class="row" id="ownF" style="margin-top:16px"><div style="flex:1 1 15rem"><label for="own">ან დაწერე შენი</label><input id="own" maxlength="40" autocomplete="off"></div><button style="align-self:flex-end">დამატება</button></form>
+  <div class="row" style="margin-top:20px"><button id="dayClear">მონიშვნების მოხსნა</button><button id="dayReset">საწყისი დღის დაბრუნება</button></div><p style="margin-top:14px">განრიგი მხოლოდ ამ მოწყობილობაზე ინახება.</p></div>
+ <div class="act" id="a-cards"><h2>მინდა გითხრა</h2><div id="say" role="status">აირჩიე ბარათი</div><div id="cards"></div><p style="margin-top:18px">ბარათი ხმითაც წაიკითხება, თუ „ეკრანის მორგებაში“ ხმას ჩართავთ და მოწყობილობას ქართული ხმა აქვს. თუ არა აქვს, აჩვენეთ ეკრანი.</p></div>
+ <div class="act" id="a-breathing"><h2 style="text-align:center">მშვიდი სუნთქვა</h2><div class="br"><div class="orb" id="orb"><i></i><span id="brT">მზად ხარ?</span></div><p>ჩაისუნთქე, როცა წრე იზრდება. ამოისუნთქე, როცა პატარავდება. გაჩერება ყოველთვის შეგიძლია.</p><button class="pri" id="brB">დაწყება</button></div></div>
+</div></div>
+</section>
+
+<!-- ============ მასწავლებლებისთვის ============ -->
+<section class="page" id="p-teachers">
+<style>
+.sets{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,11.5rem),1fr));gap:16px;margin:20px 0}
+.tc{box-shadow:0 4px 14px rgba(15,85,99,.08);flex-direction:column;justify-content:flex-start;padding:12px 12px 16px;border-radius:14px;border-color:var(--line);font-size:1.1rem;text-align:center}.tc .em{width:88%;margin:auto}.tc svg,.tc img{width:100%;height:auto;aspect-ratio:1;border-radius:16px;display:block}
+.ft{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(8px,3vw,32px);align-items:center;background:var(--soft);border-radius:16px;padding:clamp(16px,3vw,32px);margin-top:16px}.ft .em{width:min(100%,220px);margin:0 auto 12px}.ft svg.pic{width:min(100%,250px);height:auto;margin:0 auto 12px;border-radius:20px}.ft .ic{width:clamp(28px,6vw,60px);height:auto;transform:rotate(90deg)}.ft select{padding:.5em .3em}.hc .ft{border:3px solid #000}
+#big{border:0;border-radius:16px;padding:24px;width:min(94vw,640px);max-height:96vh;background:#fff;color:#13272e;text-align:center}#big::backdrop{background:rgba(11,58,69,.8)}#bigV .em{width:min(100%,52vh);margin:auto}#bigV svg,#bigV img{width:min(100%,58vh);height:auto;margin:auto;display:block;border-radius:20px}#bigL{font-size:clamp(1.6rem,6vw,2.8rem);font-weight:800;line-height:1.25;margin:14px 0}#big .row{justify-content:center}
+.maker{display:grid;gap:32px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));align-items:start}.maker form>*+*{margin-top:18px}.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}
+#mOut{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);min-height:280px}#mOut h3{margin-top:1.2em}#mOut .tcs{grid-template-columns:repeat(auto-fill,minmax(min(46%,9rem),1fr))}
+.empty{display:grid;place-items:center;text-align:center;gap:10px;padding:24px 8px}.empty .em{width:130px}
+#lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:20px;margin-top:20px}.res{border-radius:16px;border:1px solid #c9d8dc;box-shadow:0 8px 24px rgba(15,85,99,.07);background:var(--card);padding:18px;display:flex;flex-direction:column;gap:10px}.res h3,.res p{margin:0}.res .th{height:170px;border-radius:10px;background:var(--soft);display:grid;place-items:center;overflow:hidden}.res .th img{width:100%;height:100%;object-fit:contain}.res .th .em{width:120px}.res .row{gap:8px;margin-top:auto}.res button{padding:.5em .8em}.hc .res{border:3px solid #000}
+.up{background:var(--soft);border-radius:16px;padding:clamp(18px,3vw,32px);margin-bottom:32px}.up form{display:grid;gap:16px}.hc .up{border:3px solid #000}
+#drop{border:3px dashed var(--main);border-radius:20px;background:var(--card);padding:20px;text-align:center}#drop.over{background:var(--soft)}#drop input,#mPhoto{border:0;background:none;padding:8px 0}
+</style>
+<div class="band soft head" ><div class="in"><h1 tabindex="-1">გაკვეთილი, რომელიც ყველას ესმის</h1><p>აირჩიეთ მზა ბარათები, მოამზადეთ ახალი რესურსი ხელოვნური ინტელექტით ან ატვირთეთ თქვენი მასალა.</p></div><figure><img src="img/teachers.webp" alt=""></figure></div>
+<div class="band" style="padding-bottom:0"><div class="in pick"><a href="#teachers"><i class="em" data-e="1f5c2"></i>მზა ბარათები</a><a href="#make"><i class="em" data-e="1f4a1"></i>რესურსის მომზადება AI-ით</a><a href="#library"><i class="em" data-e="1f4e4"></i>ატვირთვა და ბიბლიოთეკა</a><a href="#advice"><i class="em" data-e="1f3af"></i>რჩევები კლასისთვის</a></div></div>
+<div class="band"><div class="in">
+ <div class="act on" id="a-tcards"><h2>დამხმარე ბარათები გაკვეთილისთვის</h2><p>აირჩიეთ ნაკრები. ბარათზე დაჭერისას ის დიდად გაიხსნება და ბავშვს აჩვენებთ.</p><div class="sets" role="group" aria-label="ნაკრებები" id="sets"></div><p id="setD"></p><div class="tcs" id="tcs"></div><button class="pri dl" id="setPdf">ნაკრების ჩამოტვირთვა დასაბეჭდად (PDF)</button><p class="dlS" role="status" style="margin-top:12px"></p>
+  <h2 style="margin-top:48px">დაფა „ჯერ და შემდეგ“</h2><p>აჩვენეთ, რა კეთდება ახლა და რა მოჰყვება. ჯერ დავალება აირჩიეთ, შემდეგ სასიამოვნო საქმე.</p><div class="ft"><div><label for="ft1">ჯერ</label><div id="fv1"></div><select id="ft1"></select></div><svg class="ic" data-i="up"></svg><div><label for="ft2">შემდეგ</label><div id="fv2"></div><select id="ft2"></select></div></div></div>
+ <div class="act" id="a-make"><h2>რა რესურსი მოგიმზადოთ?</h2><p>აღწერეთ, რა გჭირდებათ. AI მოამზადებს ტექსტს და სურათებიან ბარათებს. გამოყენებამდე შედეგი გადაამოწმეთ.</p>
+  <div class="maker"><form id="mf"><div><b style="display:block;margin-bottom:8px">რესურსის ტიპი</b><div class="sets" role="group" aria-label="რესურსის ტიპი" id="mTypes" style="margin:0"></div></div>
+  <div><label for="mq">თემა და მიზანი</label><textarea id="mq" rows="4" maxlength="3000" placeholder="მაგალითად: ხილის სახელები; ბავშვმა უნდა იცნოს და დაასახელოს"></textarea><div class="sets" id="mEx" style="margin:10px 0 0"></div></div>
+  <div class="two"><div><label for="mAge">ასაკი</label><select id="mAge"><option>3-5 წელი</option><option selected>6-8 წელი</option><option>9-12 წელი</option></select></div><div><label for="mCom">როგორ ურთიერთობს</label><select id="mCom"><option>ლაპარაკობს წინადადებებით</option><option selected>იყენებს ცალკეულ სიტყვებს</option><option>იყენებს სურათებს ან ჟესტებს</option></select></div><div><label for="mN">ნახატიანი ბარათები</label><select id="mN"><option value="0">არ მინდა</option><option value="4">4 ბარათი</option><option value="6" selected>6 ბარათი</option><option value="8">8 ბარათი</option></select></div></div>
+  <div id="mPh" hidden><label for="mPhoto">თქვენი მასალის ფოტო (სურვილისამებრ)</label><input type="file" id="mPhoto" accept="image/jpeg,image/png,image/webp"><p style="margin:0">მაგალითად, სახელმძღვანელოს გვერდი, რომ AI-მ გაამარტივოს. ბავშვის ფოტო არ ატვირთოთ.</p></div><p id="mSrc" style="font-weight:600" hidden></p>
+  <div class="row"><button class="pri" id="mGo">მოამზადე</button><button type="button" id="mStop" hidden>შეჩერება</button></div></form>
+  <div><p id="mSt" role="status" style="font-weight:600"></p><div id="mOut"></div>
+   <div id="mAct" hidden><div class="row" style="margin-top:16px"><button class="pri dl" id="mPdf">PDF დასაბეჭდად</button><button id="mSave">ბიბლიოთეკაში შენახვა</button></div><p class="dlS" role="status" style="margin:10px 0"></p><form id="mfix"><label for="mfx">რა შევცვალო?</label><div class="row"><input id="mfx" style="flex:1 1 12rem;width:auto" maxlength="500" placeholder="წინადადებები უფრო მოკლე გახადე" autocomplete="off"><button>შეცვლა</button></div></form></div></div></div></div>
+ <div class="act" id="a-library"><div class="up"><h2>ატვირთეთ თქვენი რესურსი</h2><p>ფაილი მხოლოდ ამ მოწყობილობის ბრაუზერში შეინახება და სხვები ვერ ნახავენ. თუ გინდათ, რომ ყველამ ნახოს, მოგვწერეთ „კონტაქტის“ გვერდიდან.</p><p id="upNo" hidden></p><form id="uf"><div class="two"><div><label for="ut">სათაური</label><input id="ut" maxlength="120" autocomplete="off"></div><div><label for="uc">კატეგორია</label><select id="uc"></select></div></div><div><label for="ud">მოკლე აღწერა</label><input id="ud" maxlength="300" autocomplete="off"></div><div id="drop"><label for="uFile">აირჩიეთ ფაილი ან ჩააგდეთ აქ</label><input type="file" id="uFile" accept="image/*,application/pdf,video/mp4,video/webm,.txt,.csv,.md"><p style="margin:0 auto" id="uName">სურათი, PDF, ვიდეო ან ტექსტი, 32 MB-მდე. Word და PowerPoint ჯერ PDF-ად შეინახეთ.</p></div><p style="margin:0">ატვირთეთ მხოლოდ ის, რისი გაზიარების უფლებაც გაქვთ. ბავშვების ფოტოები, სახელები და დიაგნოზები არ ატვირთოთ.</p><button class="pri" id="uGo" style="justify-self:start">ატვირთვა</button></form><p id="uSt" role="status" style="font-weight:600;margin:12px 0 0"></p></div>
+  <h2>ბიბლიოთეკა</h2><div class="two"><div><label for="lq">ძებნა</label><input id="lq" type="search" autocomplete="off"></div><div><label for="lc">კატეგორია</label><select id="lc"></select></div></div><p id="lSt" role="status" style="margin:16px 0 0;font-weight:600">იტვირთება...</p><div id="lib"></div></div>
+ <div class="act" id="a-advice"><div class="g2 tiles" id="teach"></div><h2 style="margin-top:48px">როგორ ვთქვათ უფრო გასაგებად</h2><div id="phr"></div>
+  <div class="g2" style="margin-top:40px"><div><h2>ოჯახთან თანამშრომლობა</h2><p>მშობელმა იცის, რა ამშვიდებს და რა აწუხებს ბავშვს. შეთანხმდით ერთ მოკლე არხზე, მაგალითად, რვეულზე ან შეტყობინებაზე, და კარგი ამბებიც გაუზიარეთ.</p></div><div><h2>კითხვები პირველ შეხვედრაზე</h2><ul><li>რა უყვარს ბავშვს?</li><li>როგორ გვატყობინებს, რომ დაიღალა ან სტკივა?</li><li>რომელი ხმა, სუნი ან შეხება აწუხებს?</li><li>რა ეხმარება დამშვიდებაში?</li></ul></div></div></div>
+</div></div>
+<dialog id="big" aria-labelledby="bigL"><div id="bigV"></div><p id="bigL"></p><div class="row"><button id="bigP">წინა</button><button id="bigN">შემდეგი</button><button class="pri" id="bigX">დახურვა</button></div></dialog>
+</section>
+
+<!-- ============ შუქურა ============ -->
+<section class="page" id="p-ask">
+<style>
+#log{display:grid;gap:16px;margin-bottom:20px}.m{padding:16px 20px;border-radius:14px;max-width:min(100%,46rem);white-space:pre-wrap}.m.u{justify-self:end;background:var(--main);color:var(--on);border-bottom-right-radius:6px}.m.a{justify-self:start;background:var(--soft);border-bottom-left-radius:6px}.m.a a{display:block;margin-top:8px;overflow-wrap:anywhere}.hc .m{border:3px solid #000}
+#sug{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:14px;margin-bottom:24px}#sug button{flex-direction:column;align-items:flex-start;text-align:left;border-radius:14px;padding:18px 20px;border-color:transparent;background:var(--soft);font-weight:400;gap:4px}#sug button:hover{border-color:var(--main)}#sug b{font-size:1.15rem}.hc #sug button{border-color:#000}
+input::file-selector-button{font:inherit;font-weight:600;margin-right:12px;padding:.5em .9em;border:2px solid var(--main);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.chk{display:flex;gap:10px;align-items:center;min-height:48px;font-weight:400;margin:6px 0 0}.chk input{width:26px;min-height:26px;height:26px;accent-color:var(--main);flex:none}
+</style>
+<div class="band sun head" ><div class="in"><h1 tabindex="-1">შუქურა გიპასუხებთ</h1><p>ჰკითხეთ, რაც გაინტერესებთ აუტიზმის შესახებ. შუქურა ხელოვნური ინტელექტია და შეიძლება შეცდეს. ის დიაგნოზს ვერ დასვამს. მნიშვნელოვანი რჩევა სპეციალისტთან გადაამოწმეთ.</p></div><figure><img src="img/ask.webp" alt=""></figure></div>
+<div class="band"><div class="in"><div id="sug"></div><div id="log" role="log" aria-label="საუბარი"></div><p id="aSt" role="status" style="font-weight:600"></p>
+<form id="af"><label for="aq">თქვენი კითხვა</label><textarea id="aq" rows="3" maxlength="2000"></textarea><label class="chk" id="webL" hidden><input type="checkbox" id="web"> მოძებნოს ინტერნეტშიც და მაჩვენოს წყაროები (უფრო ნელია)</label>
+<div class="row" style="margin-top:12px"><button class="pri" id="aGo">გაგზავნა</button><button type="button" id="aStop" hidden>შეჩერება</button><button type="button" id="aNew" hidden>ახალი საუბარი</button></div></form>
+<p style="margin-top:18px">ნუ დაწერთ ბავშვის სახელს, მისამართსა და სხვა პირად ინფორმაციას. გადაუდებელ შემთხვევაში დარეკეთ <b>112</b>-ზე.</p></div></div>
+</section>
+
+<!-- ============ დახმარება ============ -->
+<section class="page" id="p-help">
+<style>#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:20px;margin-top:20px}#list article{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px}#list p{margin:0 0 .5em}#list .tel{font-size:1.2rem;font-weight:800;display:inline-block;padding:.3em 0;margin-right:1em}</style>
+<div class="band peach head" ><div class="in"><h1 tabindex="-1">სად მივიღოთ დახმარება საქართველოში</h1><p>ეს სია ღია წყაროებით შევადგინეთ 2026 წლის დეკემბერში. ის არ არის რეკომენდაცია. მისვლამდე დარეკეთ და გადაამოწმეთ მისამართი, ფასი და რიგი.</p></div><figure><img src="img/help.webp" alt=""></figure></div>
+<div class="band"><div class="in"><div class="row" role="group" aria-label="ქალაქი" id="cities"></div><p id="cnt" role="status" style="margin:18px 0 0;font-weight:600"></p><div id="list"></div></div></div>
+<div class="band soft"><div class="in g2"><div><h2>დაფინანსება</h2><p>თბილისის მუნიციპალიტეტმა აუტიზმის მქონე ბავშვების თერაპიის ვაუჩერით დაფინანსება 2015 წელს დაიწყო. ახლანდელი პირობები ჰკითხეთ თქვენი ქალაქის მერიას ან ცენტრს.</p><p><a href="https://autism.ge/istoria/">წყარო: autism.ge</a></p></div><div><h2>რა ვკითხოთ ცენტრს</h2><ul><li>ვინ იმუშავებს ბავშვთან და რა კვალიფიკაცია აქვს?</li><li>როგორ დაისახება მიზნები და როგორ შეფასდება შედეგი?</li><li>შემიძლია სესიას დავესწრო?</li><li>როგორ რეაგირებთ, როცა ბავშვი უარს ამბობს?</li></ul><p>მოერიდეთ ყველას, ვინც „განკურნებას“ გპირდებათ.</p></div></div></div>
+</section>
+
+<!-- ============ კითხვები ============ -->
+<section class="page" id="p-questions">
+<style>details{border-top:var(--bw) solid var(--line);padding:6px 0}summary{cursor:pointer;font-weight:600;font-size:1.1rem;padding:14px 0;min-height:52px}details p{padding-bottom:6px}</style>
+<div class="band soft head" ><div class="in"><h1 tabindex="-1">ხშირად დასმული კითხვები</h1></div><figure><img src="img/questions.webp" alt=""></figure></div>
+<div class="band"><div class="in" id="faq"></div></div>
+</section>
+
+<!-- ============ კონტაქტი ============ -->
+<section class="page" id="p-contact">
+<div class="band peach head" ><div class="in"><h1 tabindex="-1">მოგვწერეთ</h1><p>გაქვთ კითხვა, შენიშვნა ან იცით ცენტრი, რომელიც სიას აკლია? ნუ მოგვწერთ ბავშვის სახელს, დიაგნოზსა და სხვა პირად ინფორმაციას.</p></div><figure><img src="img/contact.webp" alt=""></figure></div>
+<div class="band"><div class="in g2"><form id="cf" novalidate><p><label for="cn">სახელი</label><input id="cn" autocomplete="name"></p><p><label for="ce">თქვენი ელფოსტა</label><input id="ce" type="email" autocomplete="email" aria-describedby="cErr"></p><p><label for="cm">შეტყობინება</label><textarea id="cm" rows="6" aria-describedby="cErr"></textarea></p><p id="cErr" role="alert" style="font-weight:600"></p><button class="pri">წერილის მომზადება</button>
+<div id="cOut" tabindex="-1" hidden style="margin-top:24px"><h2>წერილი მზადაა</h2><p id="cInfo"></p><label for="cText">ტექსტი</label><textarea id="cText" rows="7" readonly></textarea><div class="row" style="margin-top:12px"><button type="button" id="cCopy">კოპირება</button><a class="btn pri" id="cMail">ფოსტის გახსნა</a></div><p id="cSt" role="status"></p></div></form>
+<div><h2>საკონტაქტო ინფორმაცია</h2><p><b>ელფოსტა</b><br><span data-site="email"></span></p><p><b>ტელეფონი</b><br><span data-site="phone"></span></p><p><b>სოციალური ქსელი</b><br><span data-site="social"></span></p><p>გადაუდებელ შემთხვევაში დარეკეთ <b>112</b>-ზე.</p></div></div></div>
+</section>
+</main>
+
+<div class="strip" aria-hidden="true"></div>
+<footer><style>footer{background:#0b3a45;color:#fff}footer a{color:#fff;display:inline-block;padding:.5em 1.2em .5em 0}footer p{max-width:none}.hc footer{background:#000}footer :focus-visible{outline-color:#fff}</style>
+<div class="band"><div class="in"><p><b>საიტი საინფორმაციოა და არ ცვლის სპეციალისტის კონსულტაციას.</b></p><p>რეგისტრაცია და რეკლამა არ გვაქვს. ბავშვების პირად მონაცემებს არ ვაგროვებთ.</p><p>ბარათების 3D სურათები: Microsoft Fluent Emoji (MIT ლიცენზია).</p><div><a href="#about">აუტიზმის შესახებ</a><a href="#help">სად მივიღოთ დახმარება</a><a href="#contact">კონტაქტი</a></div></div></div></footer>
+
+<script src="config.js"></script>
+<script>
+{
+const SITE=window.SITE||{};
+const CENTERS=[
+{c:'თბილისი',n:'აუტიზმის ცენტრი „ფერადი ქალაქი“',a:'ემირ ბურჯანაძის ქ. 121',t:['+995 555 23 02 25','+995 599 19 09 90'],s:'https://autism.ge/kontakti/'},
+{c:'თბილისი',n:'თბილისის აუტიზმის ცენტრი',a:'შარტავას ქ. 50; წინანდლის ქ. 11',t:['+995 595 64 95 90'],s:'https://www.facebook.com/Tbilisiautismcenter/'},
+{c:'თბილისი',n:'აუტიზმის ქართულ-ამერიკული ცენტრი „ლოლიპოპი“',a:'ბალანჩივაძის ქ. 2',t:['+995 579 38 33 83','+995 599 72 86 89'],s:'https://www.yell.ge/company.php?lan=geo&id=143748'},
+{c:'თბილისი',n:'კამილიანელების სამედიცინო ცენტრი',a:'ანაპის 414-ე დივიზიის ქ. 11',t:['+995 32 260 07 03'],d:'საიტზე მითითებულია თბილისის მერიის ბავშვთა აუტიზმის პროგრამა.',s:'https://camillians.ge/ge/medical-center/autism-program'},
+{c:'თბილისი',n:'ბავშვთა და მოზარდთა აბილიტაციის ცენტრი „ფაზლი“',a:'ფალიაშვილის ქ. 83',t:['+995 599 33 67 36'],s:'https://www.yp.com.ge/ka/organizations?start=3500'},
+{c:'ბათუმი',n:'აბილიტაციისა და აუტიზმის კორექციის ცენტრი PAKI',a:'გორგასლის ჩიხი 7',t:['+995 558 38 48 43'],s:'https://www.facebook.com/pakicenterbatumi'},
+{c:'ქუთაისი',n:'ხიდი სოციალური ინკლუზიისთვის',a:'ბესიკის ქ. 19',t:['+995 568 04 77 22','+995 568 11 95 00'],s:'https://yp.com.ge/ka/organizations?filter_tag%5B0%5D=2041'}];
+
+const MYTHS=[
+['ვაქცინა აუტიზმს იწვევს.','არა. მრავალწლიანმა კვლევებმა სხვადასხვა ქვეყანაში ვაქცინებსა და აუტიზმს შორის კავშირი ვერ აჩვენა.'],
+['აუტიზმი აღზრდის შედეგია.','არა. აუტიზმი თავის ტვინის განვითარებას უკავშირდება და მასში ბევრი ფაქტორი მონაწილეობს, მათ შორის გენეტიკა.'],
+['აუტიზმის მქონე ბავშვს მეგობრობა არ სურს.','ბევრს სურს, თუმცა ურთიერთობის დაწყება შეიძლება უჭირდეს ან მას სხვანაირად გამოხატავდეს.'],
+['თუ არ ლაპარაკობს, ვერც იგებს.','ლაპარაკი და გაგება სხვადასხვა უნარია. ბავშვს შეუძლია გვითხრას ჟესტით, სურათით ან მოწყობილობით.'],
+['ყველას განსაკუთრებული ნიჭი აქვს.','უნარები ძალიან განსხვავებულია. ყველა ბავშვს აქვს ძლიერი მხარეები, მაგრამ გენიოსობას ნუ მოვითხოვთ.']];
+
+const TIPS=[
+['1f4ac','კომუნიკაცია',['ჯერ სახელით მიმართეთ, შემდეგ უთხარით სათქმელი.','ილაპარაკეთ მოკლედ და კონკრეტულად.','დაელოდეთ პასუხს. ჩუმად დათვალეთ ათამდე.','სიტყვას დაურთეთ სურათი ან ჟესტი.','მზერით კონტაქტს ნუ მოსთხოვთ. შეიძლება გისმენდეთ და სხვაგან იყურებოდეს.']],
+['1f4c5','დღის რეჟიმი',['მთავარი საქმეები ყოველდღე ერთნაირი რიგით დაალაგეთ.','გამოიყენეთ <a href="#schedule">სურათებიანი განრიგი</a>.','ცვლილების შესახებ წინასწარ გააფრთხილეთ.','ახალი რამ ნელ-ნელა, ნაცნობ გარემოში გააცანით.']],
+['1f442','სენსორული გადატვირთვა',['დააკვირდით, რა აწუხებს: ხმა, შუქი, სუნი თუ ქსოვილი.','ხმაურიან ადგილას თან წაიღეთ ყურსასმენი.','სახლში მოაწყვეთ წყნარი კუთხე.','ხელების ქნევა ან რწევა ხშირად ამშვიდებს. ნუ აუკრძალავთ, თუ ზიანს არ აყენებს.']],
+['1f319','ძილი',['ძილის წინ ყოველთვის ერთნაირი რიგი დაიცავით.','ოთახი იყოს ბნელი და წყნარი.','ერთი-ორი კვირა ჩაიწერეთ, როდის იძინებს და იღვიძებს.','თუ პრობლემა გრძელდება, ჩანაწერი პედიატრს აჩვენეთ.']],
+['1f963','კვება',['შეიძლება ბავშვი საჭმელს ფერით ან სტრუქტურით ირჩევდეს. ეს ჯიუტობა არ არის.','ახალი საჭმელი ნაცნობის გვერდით მცირედ დადეთ და ძალით ნუ აჭმევთ.','ჩაინიშნეთ, რას, სად და როდის ჭამს.','ექიმს მიმართეთ, თუ ბავშვი იკლებს წონაში, ხშირად ახველებს ან იხრჩობა ჭამისას, ან ჭამს იმას, რაც საჭმელი არ არის.']],
+['1f9e1','ერთად ყოფნა',['დაიწყეთ იმით, რაც ბავშვს აინტერესებს.','შეაქეთ კონკრეტულად: „კარგად დაალაგე კუბები“.','ისეთ აქტივობას ნუ აიძულებთ, რომელიც აწუხებს.','დასვენებისთვის ყოველდღე დატოვეთ თავისუფალი დრო.']]];
+
+const TEACH=[
+['1f3eb','კლასის მოწყობა',['ბავშვს მიეცით მუდმივი ადგილი, კარისა და ხმაურისგან მოშორებით.','შეამცირეთ ზედმეტი სურათები დაფის გარშემო.','მოაწყვეთ წყნარი კუთხე, სადაც წასვლა სასჯელი არ არის.']],
+['1f4c5','ხილული განრიგი',['დღის გეგმა სურათებით დაფაზე გამოაკარით.','გადასვლამდე ხუთი და ერთი წუთით ადრე გააფრთხილეთ.','თუ გეგმა იცვლება, აჩვენეთ, რა შეიცვალა და რა რჩება იგივე.']],
+['1f4dd','დავალებები',['დიდი დავალება პატარა ნაბიჯებად დაყავით.','აჩვენეთ დასრულებული ნიმუში.','პასუხის სხვადასხვა გზა დაუშვით: თქმა, დაწერა, მითითება ან დახატვა.','ბავშვის ინტერესი გაკვეთილში გამოიყენეთ.']],
+['1f91d','თანატოლებთან ურთიერთობა',['ჯგუფში თითოეულს ნათელი როლი მიეცით.','დასვენებაზე შესთავაზეთ მშვიდი აქტივობა არჩევანით.','კლასს ესაუბრეთ განსხვავებულობაზე. დიაგნოზი ოჯახის თანხმობის გარეშე არ ახსენოთ.']],
+['1f9d8','როცა რთულია',['შეამჩნიეთ პირველი ნიშნები: ყურებზე ხელის აფარება, სიარული, გაჩუმება.','შეთანხმდით ბარათზე „დასვენება მინდა“ და მას ყოველთვის უპასუხეთ.','გადატვირთვისას მოთხოვნები შეამცირეთ და ცოტა ილაპარაკეთ.']],
+['1f50d','შეფასება',['წინასწარ უთხარით, რა ფორმით შემოწმდება ცოდნა.','საჭიროებისას მიეცით მეტი დრო და წყნარი ოთახი.','შეადარეთ ბავშვის დღევანდელი შედეგი მისსავე წინა შედეგს.']]];
+
+const PHR=[['„კარგად მოიქეცი“','„დაჯექი სკამზე და მომისმინე“'],['„ცოტა ხანში გავალთ“','„ხუთ წუთში გავალთ ეზოში“'],['„ნუ დარბიხარ!“','„ფეხით იარე“'],['„აბა, რა უნდა გააკეთო?“','„ახლა რვეული გადაშალე“']];
+
+const FAQ=[
+['აუტიზმი იკურნება?','აუტიზმი დაავადება არ არის და „განკურნება“ არ სჭირდება. სწორი მხარდაჭერა ბავშვს კომუნიკაციასა და ყოველდღიურ უნარებში ეხმარება. ერიდეთ ყველას, ვინც სწრაფ განკურნებას გპირდებათ.'],
+['რა ასაკში დგინდება დიაგნოზი?','ჯანმრთელობის მსოფლიო ორგანიზაციის მიხედვით, დიაგნოზის დასმა, ჩვეულებრივ, ორი წლის ასაკიდან შეიძლება. ბევრს მას გაცილებით გვიან უსვამენ.'],
+['ჩემი შვილი ილაპარაკებს?','ამას წინასწარ ვერავინ იტყვის. ზოგი მოგვიანებით იწყებს ლაპარაკს, ზოგი კი სხვა გზით ურთიერთობს. ლოგოპედს ჰკითხეთ სურათებისა და სხვა დამხმარე საშუალებების შესახებ.'],
+['შეუძლია ბავშვს ჩვეულებრივ სკოლაში სიარული?','ბევრს შეუძლია, თუ სათანადო მხარდაჭერა აქვს. სკოლასა და სპეციალისტთან ერთად განიხილეთ, რა სჭირდება თქვენს შვილს.'],
+['რატომ ჩანს გოგონებში ნაკლებად?','გოგონები ხშირად ბაძავენ სხვების ქცევას და სირთულეებს მალავენ. ამიტომ ნიშნები შეიძლება გვიან შეამჩნიონ.'],
+['რა ვუთხრა ნათესავებს?','ცოტაც საკმარისია: „მისი ტვინი სხვანაირად აღიქვამს სამყაროს. ხმაური აწუხებს, წინასწარ გაფრთხილება კი ეხმარება“. უთხარით, კონკრეტულად როგორ დაგეხმარონ.'],
+['ინახავს საიტი ჩემი შვილის მონაცემებს?','არა. ატვირთული რესურსებიც მხოლოდ თქვენს ბრაუზერში რჩება. შუქურას საუბარს საიტი არ ინახავს, მაგრამ კითხვა პასუხისთვის ხელოვნურ ინტელექტს ეგზავნება, ამიტომ პირადი მონაცემები ნუ დაწერთ. განრიგი და ეკრანის პარამეტრები მხოლოდ თქვენს მოწყობილობაში ინახება. რეგისტრაცია საჭირო არ არის.']];
+
+const IC={cards:'<rect x="3" y="6" width="11" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12M6 13l2.500-3 2.500 3-2.500 3z"/>',pencil:'<path d="m4 20 1-5L16 4l4 4L9 19zM14 6l4 4"/>',note:'<circle cx="7" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M10 18V5l10-2v13"/>',brush:'<path d="M9 14 19 3.500a1.500 1.500 0 0 1 2 2L11 16M9 14c-4 0-3 4-6 6 4 1.500 8 0 8-4z"/>',eye:'<path d="M2 12c5-8 15-8 20 0-5 8-15 8-20 0z"/><circle cx="12" cy="12" r="3"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',q:'<circle cx="12" cy="12" r="9"/><path d="M9 10c0-4 6-4 6-.500 0 2-3 2-3 4M12 17v.200"/>',file:'<path d="M6 2h8l5 5v15H6zM14 2v5h5M9 13h7M9 17h7"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',bowl:'<path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/>',shirt:'<path d="M8 3 2 7l2 4 3-1v11h10V10l3 1 2-4-6-4a4 4 0 0 1-8 0z"/>',bag:'<path d="M6 21V9a6 6 0 0 1 12 0v12zM10 3a2 2 0 0 1 4 0M9 14h6v7H9z"/>',ball:'<circle cx="12" cy="12" r="9"/><path d="M3 12c6-3 12-3 18 0M12 3c-3 6-3 12 0 18"/>',tree:'<path d="M12 22v-9M12 2a5 5 0 0 1 4.500 7.500A4 4 0 0 1 15 17H9a4 4 0 0 1-1.500-7.500A5 5 0 0 1 12 2z"/>',book:'<path d="M12 6C10 4 7 4 3 4v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',moon:'<path d="M20 14A8 8 0 1 1 10 4a7 7 0 0 0 10 10z"/>',house:'<path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/>',cup:'<path d="M6 4h12l-2 17H8zM7 10h10"/>',plaster:'<rect x="2" y="8" width="20" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M12 10v4M10 12h4"/>',hand:'<path d="M7 13V7a1.500 1.500 0 0 1 3 0v4-6.500a1.500 1.500 0 0 1 3 0V11 6a1.500 1.500 0 0 1 3 0v6-3a1.500 1.500 0 0 1 3 0v6a7 7 0 0 1-7 7c-3 0-4-1-6-4l-2.500-4a1.500 1.500 0 0 1 2.500-1z"/>',ear:'<path d="M7 9a5 5 0 0 1 10 0c0 4-4 4-4 8a3 3 0 0 1-6 0M10 9a2 2 0 0 1 4 0c0 2-2 2-2 4"/>',check:'<path d="m4 13 5 5L20 6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',heart:'<path d="M12 21C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 12 19 15 12 21z"/>',toilet:'<path d="M6 3h5v8H6zM5 11h14a6 6 0 0 1-5 6v4H8v-4a7 7 0 0 1-3-6z"/>',pause:'<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',people:'<circle cx="8" cy="7" r="3.500"/><circle cx="17" cy="11" r="2.500"/><path d="M2 21v-3a6 6 0 0 1 11-3M13 21v-1a4 4 0 0 1 8 0v1"/>',smile:'<circle cx="12" cy="12" r="9"/><path d="M8 14c2 3 6 3 8 0M9 9v.5M15 9v.5"/>',talk:'<path d="M4 4h16v12h-9l-5 5v-5H4zM8 9h8M8 12h5"/>',cloud:'<path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.500 1 3.500 3.500 0 0 1 0 7z"/>',star:'<path d="m12 3 2.700 5.700 6.300.8-4.600 4.300 1.200 6.200L12 17l-5.600 3 1.200-6.200L3 9.500l6.300-.8z"/>',up:'<path d="M12 20V4M5 11l7-7 7 7"/>',down:'<path d="M12 4v16M5 13l7 7 7-7"/>'};
+
+const SH=["1f465 1f4d6 270f 1f9ee 1f3a8 1f3b5 1f37d 1f333 1f6bd 1f3e0 1f442 270b 1f92b 23f3 1f9fa 1f91d 2753 1f6cb 23f0 1f50a 1f95b 2705 1f440 1f3c1 1f4e5 1f603 1f622 1f620 1f628 1f62e 1f60c 1f9e9 1f3d5 2600 1f9fc 1f455 1f392 1f6b6 1f4da 1f3e1 1f6c1 1f319 1f44d 1f44e 1f963 1f964 1fa79 1f971 1f917 1f9d8 1f4ac 1f4c5 1f449 1f49b 1f3eb 1f468-200d-1f469-200d-1f467 1f50d 1f9e0 1f4dd 2b50 1f34e 1f34b 1fad0 1f966 1f34a 1f347 1f9f8 1f4c4 1f3ac 1f5bc 1f4cd 2709 1f4a1 1f3af 1f9e1 1f4cb 1f6cc 1f4e4 1f5c2 1f58d 1f981 1f388 1f431 1f436 1f41f 1f697 26bd 1f30d 1f4f7 1f3e5", "0030-20e3 0031-20e3 0032-20e3 0033-20e3 0034-20e3 0035-20e3 0036-20e3 0037-20e3 0038-20e3 0039-20e3 231a 2601 2602 2614 26a1 26be 26c4 26c5 26f5 2702 2708 2716 2744 274c 2764 2795 2796 2797 2b1b 2b1c 2b55 1f300 1f301 1f302 1f303 1f304 1f305 1f306 1f307 1f308 1f309 1f30a 1f30b 1f30c 1f30e 1f30f 1f310 1f311 1f312 1f313 1f314 1f315 1f316 1f317 1f318 1f31a 1f31b 1f31c 1f31d 1f31e 1f31f 1f320 1f321 1f324 1f325 1f326 1f327 1f328 1f329 1f32a 1f32b 1f32c 1f32d 1f32e 1f32f 1f330 1f331 1f332 1f334 1f335 1f336 1f337 1f338 1f339 1f33a 1f33b 1f33c 1f33d 1f33e 1f33f 1f340 1f341 1f342 1f343 1f344 1f345 1f346 1f348 1f349 1f34c 1f34d 1f34f 1f350 1f351 1f352 1f353 1f354 1f355 1f356 1f357 1f358 1f359 1f35a 1f35b 1f35c 1f35d 1f35e 1f35f 1f360 1f361 1f362 1f363 1f364 1f365 1f366 1f367 1f368 1f369 1f36a 1f36b 1f36c 1f36d 1f36e 1f36f 1f370 1f371 1f372 1f373 1f374 1f375 1f37c 1f37f 1f380 1f381", "1f382 1f383 1f384 1f385 1f386 1f387 1f389 1f38a 1f38b 1f38c 1f38d 1f38e 1f38f 1f390 1f391 1f393 1f396 1f397 1f399 1f39a 1f39b 1f39e 1f39f 1f3a0 1f3a1 1f3a2 1f3a3 1f3a4 1f3a5 1f3a6 1f3a7 1f3a9 1f3aa 1f3ab 1f3ad 1f3ae 1f3b1 1f3b2 1f3b3 1f3b4 1f3b6 1f3b7 1f3b8 1f3b9 1f3ba 1f3bb 1f3bc 1f3bd 1f3be 1f3bf 1f3c0 1f3c2 1f3c3 1f3c4 1f3c5 1f3c6 1f3c7 1f3c8 1f3c9 1f3ca 1f3cb 1f3cc 1f3cd 1f3ce 1f3cf 1f3d0 1f3d1 1f3d2 1f3d3 1f3d4 1f3d6 1f3d7 1f3d8 1f3d9 1f3da 1f3db 1f3dc 1f3dd 1f3de 1f3df 1f3e2 1f3e3 1f3e4 1f3e6 1f3e7 1f3e8 1f3e9 1f3ea 1f3ec 1f3ed 1f3ee 1f3ef 1f3f0 1f3f3 1f3f4 1f3f5 1f3f7 1f3f8 1f3f9 1f3fa 1f400 1f401 1f402 1f403 1f404 1f405 1f406 1f407 1f408 1f409 1f40a 1f40b 1f40c 1f40d 1f40e 1f40f 1f410 1f411 1f412 1f413 1f414 1f415 1f416 1f417 1f418 1f419 1f41a 1f41b 1f41c 1f41d 1f41e 1f420 1f421 1f422 1f423 1f424 1f425 1f426 1f427 1f428 1f429 1f42a 1f42b 1f42c", "1f42d 1f42e 1f42f 1f430 1f432 1f433 1f434 1f435 1f437 1f438 1f439 1f43a 1f43b 1f43c 1f43d 1f43e 1f43f 1f441 1f443 1f444 1f445 1f446 1f447 1f448 1f44a 1f44b 1f44c 1f44f 1f450 1f451 1f452 1f453 1f454 1f456 1f457 1f458 1f45a 1f45b 1f45c 1f45d 1f45e 1f45f 1f461 1f462 1f463 1f464 1f466 1f467 1f468 1f469 1f46a 1f46b 1f46c 1f46d 1f46e 1f46f 1f470 1f471 1f472 1f473 1f474 1f475 1f476 1f477 1f478 1f479 1f47a 1f47b 1f47c 1f47d 1f47e 1f481 1f482 1f483 1f485 1f486 1f487 1f488 1f48c 1f48d 1f48e 1f490 1f492 1f493 1f494 1f495 1f496 1f497 1f498 1f499 1f49a 1f49c 1f49d 1f49e 1f49f 1f4a0 1f4a2 1f4a4 1f4a5 1f4a6 1f4a7 1f4a8 1f4a9 1f4aa 1f4ab 1f4ad 1f4ae 1f4af 1f4b1 1f4b2 1f4b3 1f4b4 1f4b5 1f4b6 1f4b7 1f4b8 1f4b9 1f4ba 1f4bb 1f4bc 1f4bd 1f4be 1f4bf 1f4c0 1f4c1 1f4c2 1f4c3 1f4c6 1f4c7 1f4c8 1f4c9 1f4ca 1f4cc 1f4ce 1f4cf 1f4d0 1f4d1 1f4d2 1f4d3 1f4d4 1f4d5 1f4d7 1f4d8 1f4d9", "1f4db 1f4dc 1f4de 1f4df 1f4e0 1f4e1 1f4e2 1f4e3 1f4e6 1f4e7 1f4e8 1f4e9 1f4ea 1f4eb 1f4ec 1f4ed 1f4ee 1f4ef 1f4f0 1f4f1 1f4f2 1f4f3 1f4f4 1f4f5 1f4f6 1f4f8 1f4f9 1f4fa 1f4fb 1f4fc 1f4fd 1f4ff 1f534 1f535 1f56f 1f570 1f573 1f574 1f575 1f576 1f577 1f578 1f579 1f57a 1f587 1f58a 1f58b 1f58c 1f590 1f596 1f5a4 1f5a5 1f5a8 1f5b1 1f5b2 1f5c3 1f5c4 1f5d1 1f5d2 1f5d3 1f5dc 1f5dd 1f5de 1f5e3 1f5e8 1f5ef 1f5f3 1f5fa 1f5fb 1f5fc 1f5fd 1f5fe 1f5ff 1f600 1f601 1f602 1f604 1f605 1f606 1f607 1f609 1f60a 1f60b 1f60d 1f60e 1f60f 1f610 1f611 1f612 1f613 1f614 1f615 1f616 1f617 1f618 1f619 1f61a 1f61b 1f61c 1f61d 1f61e 1f61f 1f621 1f623 1f624 1f625 1f626 1f627 1f629 1f62a 1f62b 1f62c 1f62d 1f62f 1f630 1f631 1f632 1f633 1f634 1f635 1f636 1f637 1f638 1f639 1f63a 1f63b 1f63c 1f63d 1f63e 1f63f 1f640 1f641 1f642 1f643 1f644 1f645 1f646 1f647 1f648 1f649 1f64a 1f64b 1f64c 1f64d", "1f64e 1f64f 1f680 1f681 1f682 1f683 1f684 1f685 1f686 1f687 1f688 1f689 1f68a 1f68b 1f68c 1f68d 1f68e 1f68f 1f690 1f691 1f692 1f693 1f694 1f695 1f696 1f698 1f699 1f69a 1f69b 1f69c 1f69d 1f69e 1f69f 1f6a0 1f6a1 1f6a2 1f6a3 1f6a4 1f6a5 1f6a6 1f6a7 1f6a8 1f6a9 1f6aa 1f6ab 1f6ad 1f6ae 1f6af 1f6b0 1f6b1 1f6b2 1f6b3 1f6b4 1f6b5 1f6b7 1f6b8 1f6b9 1f6ba 1f6bb 1f6bc 1f6be 1f6bf 1f6c0 1f6c2 1f6c3 1f6c4 1f6c5 1f6cd 1f6ce 1f6cf 1f6d1 1f6d2 1f6d5 1f6d6 1f6d7 1f6dc 1f6dd 1f6de 1f6df 1f6e0 1f6e1 1f6e2 1f6e3 1f6e4 1f6e5 1f6e9 1f6eb 1f6ec 1f6f0 1f6f3 1f6f4 1f6f5 1f6f6 1f6f7 1f6f8 1f6f9 1f6fa 1f6fb 1f6fc 1f7e0 1f7e1 1f7e2 1f7e3 1f7e4 1f7e5 1f7e6 1f7e7 1f7e8 1f7e9 1f7ea 1f7eb 1f90c 1f90d 1f90e 1f90f 1f910 1f911 1f912 1f913 1f914 1f915 1f916 1f918 1f919 1f91a 1f91b 1f91c 1f91e 1f91f 1f920 1f921 1f922 1f923 1f925 1f926 1f927 1f928 1f929 1f92a 1f92d 1f92f 1f930 1f931 1f932", "1f933 1f934 1f935 1f936 1f937 1f938 1f939 1f93a 1f93c 1f93d 1f93e 1f93f 1f940 1f941 1f944 1f945 1f947 1f948 1f949 1f94a 1f94b 1f94c 1f94d 1f94e 1f94f 1f950 1f951 1f952 1f953 1f954 1f955 1f956 1f957 1f958 1f959 1f95a 1f95c 1f95d 1f95e 1f95f 1f960 1f961 1f962 1f965 1f967 1f968 1f969 1f96a 1f96b 1f96c 1f96d 1f96e 1f96f 1f970 1f972 1f973 1f974 1f975 1f976 1f977 1f978 1f979 1f97a 1f97b 1f97c 1f97d 1f97e 1f97f 1f980 1f982 1f983 1f984 1f985 1f986 1f987 1f988 1f989 1f98a 1f98b 1f98c 1f98d 1f98e 1f98f 1f990 1f991 1f992 1f993 1f994 1f995 1f996 1f997 1f998 1f999 1f99a 1f99b 1f99c 1f99d 1f99e 1f99f 1f9a0 1f9a1 1f9a2 1f9a3 1f9a4 1f9a5 1f9a6 1f9a7 1f9a8 1f9a9 1f9aa 1f9ab 1f9ac 1f9ad 1f9ae 1f9af 1f9b5 1f9b6 1f9b7 1f9b8 1f9b9 1f9ba 1f9bb 1f9bc 1f9bd 1f9be 1f9bf 1f9c0 1f9c1 1f9c2 1f9c3 1f9c4 1f9c5 1f9c6 1f9c7 1f9c8 1f9c9 1f9ca 1f9cb 1f9cc 1f9cd 1f9ce 1f9cf 1f9d0 1f9d1", "1f9d2 1f9d3 1f9d4 1f9d5 1f9d6 1f9d7 1f9d9 1f9da 1f9db 1f9dc 1f9dd 1f9de 1f9df 1f9e2 1f9e3 1f9e4 1f9e5 1f9e6 1f9e7 1f9ea 1f9eb 1f9ec 1f9ed 1f9ef 1f9f0 1f9f1 1f9f2 1f9f3 1f9f4 1f9f5 1f9f6 1f9f7 1f9f9 1f9fb 1f9fd 1f9fe 1f9ff 1fa70 1fa71 1fa72 1fa73 1fa74 1fa75 1fa76 1fa77 1fa78 1fa7a 1fa7b 1fa7c 1fa80 1fa81 1fa82 1fa83 1fa84 1fa85 1fa86 1fa87 1fa88 1fa90 1fa91 1fa92 1fa93 1fa94 1fa95 1fa96 1fa97 1fa98 1fa99 1fa9a 1fa9b 1fa9c 1fa9d 1fa9e 1fa9f 1faa0 1faa1 1faa2 1faa3 1faa4 1faa5 1faa7 1faa8 1faa9 1faaa 1faab 1faac 1faad 1faae 1faaf 1fab0 1fab1 1fab2 1fab3 1fab4 1fab5 1fab6 1fab7 1fab8 1fab9 1faba 1fabb 1fabc 1fabd 1fabf 1fac0 1fac1 1fac2 1fac3 1fac4 1fac5 1face 1facf 1fad1 1fad2 1fad3 1fad4 1fad5 1fad6 1fad7 1fad8 1fad9 1fada 1fadb 1fae0 1fae1 1fae2 1fae3 1fae4 1fae5 1fae6 1fae7 1fae8 1faf0 1faf1 1faf2 1faf3 1faf4 1faf5 1faf6 1faf7 1faf8"].map(x=>x.split(' ')),EM={};SH.forEach((l,i)=>l.forEach((k,j)=>EM[k]=[i,j%12,Math.floor(j/12)]));
+const key=t=>[...String(t||'').trim()].map(c=>c.codePointAt(0).toString(16)).filter(c=>c!='fe0f'&&!/^1f3f[b-f]$/.test(c)).join('-').replace(/^3(\d)-20e3$/,'003$1-20e3');
+const eS=k=>{const [i,x,y]=EM[k]||EM['2b50'];return `background-image:url(img/e${i}.webp);background-position:${x/11*100}% ${y/11*100}%`},em=k=>`<i class="em" style="${eS(k)}"></i>`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]||IC.star}</svg>`;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('nn-'+k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem('nn-'+k,JSON.stringify(v))}catch{}};
+$$('svg[data-i]').forEach(s=>{s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.innerHTML=IC[s.dataset.i]});
+$$('[data-e]').forEach(e=>e.style.cssText+=eS(e.dataset.e));
+$$('[data-site]').forEach(e=>e.textContent=SITE[e.dataset.site]||'[შესავსებია]');
+
+/* ტექსტური ბლოკები */
+const block=([i,t,l])=>`<div><h2 class="row" style="flex-wrap:nowrap">${em(i)}<span>${t}</span></h2><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+$('#tips').innerHTML=TIPS.map(block).join('');$('#teach').innerHTML=TEACH.map(block).join('');
+$('#myths').innerHTML=MYTHS.map(m=>`<div class="myth"><p><b>მითი</b>${m[0]}</p><p><b>ფაქტი</b>${m[1]}</p></div>`).join('');
+$('#phr').innerHTML=PHR.map(m=>`<div class="myth"><p><b>ნაცვლად</b>${m[0]}</p><p><b>თქვით</b>${m[1]}</p></div>`).join('');
+$('#faq').innerHTML=FAQ.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+/* პარამეტრები */
+let P=Object.assign({size:1,hc:false,still:false,snd:false},load('prefs',{}));
+const prefs=()=>{root.classList.toggle('t2',P.size==2);root.classList.toggle('t3',P.size==3);root.classList.toggle('hc',P.hc);root.classList.toggle('still',P.still);
+ $$('[data-size]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.size==P.size));$$('[data-opt]').forEach(b=>b.setAttribute('aria-pressed',!!P[b.dataset.opt]));save('prefs',P)};
+prefs();
+$$('[data-size]').forEach(b=>b.onclick=()=>{P.size=+b.dataset.size;prefs()});
+$$('[data-opt]').forEach(b=>b.onclick=()=>{P[b.dataset.opt]=!P[b.dataset.opt];prefs();if(b.dataset.opt=='snd')P.snd?tone():window.speechSynthesis?.cancel()});
+const tog=(b,f)=>b.onclick=()=>b.setAttribute('aria-expanded',f());
+tog($('#setB'),()=>!($('#panel').hidden=!$('#panel').hidden));tog($('#menuB'),()=>$('#nav').classList.toggle('open'));
+let ac;const tone=()=>{if(!P.snd)return;try{ac=ac||new AudioContext();ac.resume();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=392;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.08);g.gain.linearRampToValueAtTime(0,t+.7);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.75)}catch{}};
+const speak=t=>{if(!P.snd)return;const s=window.speechSynthesis,v=s?.getVoices().find(v=>/^ka/i.test(v.lang));if(!v)return tone();s.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.85;s.speak(u)};
+window.speechSynthesis?.getVoices();
+
+/* გვერდები */
+const PG=['home','about','parents','kids','teachers','help','questions','contact','ask'],ACT={emotions:'emotions',schedule:'schedule','cards-say':'cards',breathing:'breathing',teachers:'tcards',make:'make',library:'library',advice:'advice'},TP=['teachers','make','library','advice'];
+const go=first=>{const h=location.hash.slice(1),act=ACT[h]||(h=='kids'?'emotions':''),p=TP.includes(h)?'teachers':act?'kids':PG.includes(h)?h:'home',was=$('.page.on').id;
+ $$('.page').forEach(s=>s.classList.toggle('on',s.id=='p-'+p));
+ $$('nav a').forEach(a=>a.hash=='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(act){$$('#p-'+p+' .act').forEach(s=>s.classList.toggle('on',s.id=='a-'+act));$$('.pick a').forEach(a=>ACT[a.hash.slice(1)]==act?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+ if(act!='breathing')brStop();
+ $('#nav').classList.remove('open');$('#menuB').setAttribute('aria-expanded',false);
+ if(!first&&was!='p-'+p){scrollTo(0,0);$('#p-'+p+' h1').focus({preventScroll:true})}};
+$('#skip').onclick=e=>{e.preventDefault();const h=$('.page.on h1');h.focus();h.scrollIntoView()};
+
+/* ემოციები */
+const E={
+joy:{n:'სიხარული',e:'1f603',d:'პირი ფართოდ იღიმის. თვალები ღიაა.',w:'ასე შეიძლება იყოს, როცა საყვარელ თამაშს ვთამაშობთ.'},
+sad:{n:'სევდა',e:'1f622',d:'პირის კუთხეები ქვემოთაა. თვალთან ცრემლია.',w:'ასე შეიძლება იყოს, როცა სათამაშო დავკარგეთ.'},
+anger:{n:'ბრაზი',e:'1f620',d:'წარბები შეკრულია. პირი მოკუმულია.',w:'ასე შეიძლება იყოს, როცა რაღაც უსამართლოდ მოხდა.'},
+fear:{n:'შიში',e:'1f628',d:'თვალები ფართოა. შუბლი გალურჯებულია. პირი ღიაა.',w:'ასე შეიძლება იყოს, როცა ძალიან ხმამაღალი ხმა გავიგეთ.'},
+wow:{n:'გაკვირვება',e:'1f62e',d:'თვალები ფართოა. პირი მრგვლად ღიაა.',w:'ასე შეიძლება იყოს, როცა მოულოდნელი რამ დავინახეთ.'},
+calm:{n:'სიმშვიდე',e:'1f60c',d:'თვალები დახუჭულია. პირი ოდნავ იღიმის.',w:'ასე შეიძლება იყოს, როცა ვისვენებთ.'}};
+const face=e=>em(e.e);
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let deck=[],cur;const nextFace=()=>{if(!deck.length){deck=mix(Object.keys(E));if(deck[0]==cur)deck.reverse()}cur=deck.shift();const e=E[cur];
+ $('#face').innerHTML=face(e);$('#clue').textContent=e.d;$('#emoMsg').textContent='';
+ $('#opts').innerHTML=mix([cur,...mix(Object.keys(E).filter(k=>k!=cur)).slice(0,2)]).map(k=>`<button data-k="${k}">${E[k].n}</button>`).join('')};
+$('#opts').onclick=ev=>{const b=ev.target.closest('button');if(!b||b.getAttribute('aria-disabled'))return;if(b.dataset.k==cur){$$('#opts button').forEach(x=>x==b?x.setAttribute('aria-disabled',true):x.disabled=true);b.classList.add('ok');b.innerHTML=ic('check')+esc(E[cur].n);$('#emoMsg').textContent='სწორია! ეს არის '+E[cur].n+'. '+E[cur].w;tone()}else{b.disabled=true;$('#emoMsg').textContent='სცადე კიდევ ერთხელ. დააკვირდი თვალებსა და პირს.'}};
+$('#emoNext').onclick=nextFace;nextFace();
+
+/* ჩემი დღე */
+const A={wake:['2600','გაღვიძება'],wash:['1f9fc','ხელ-პირის დაბანა'],dress:['1f455','ჩაცმა'],eat:['1f37d','ჭამა'],school:['1f392','სკოლა ან ბაღი'],play:['1f9f8','თამაში'],walk:['1f6b6','სეირნობა'],read:['1f4da','წიგნის კითხვა'],rest:['1f6cb','დასვენება'],home:['1f3e1','სახლში დაბრუნება'],bath:['1f6c1','ბანაობა'],sleep:['1f6cc','ძილი']};
+const DEF=()=>['wake','wash','eat','school','play','bath','sleep'].map(k=>({k,d:false}));
+let D=load('day',null);if(!Array.isArray(D))D=DEF();const nm=x=>A[x.k]?A[x.k][1]:x.t||'';
+const draw=()=>{save('day',D);$('#day').innerHTML=D.map((x,i)=>{const n=esc(nm(x));return `<li class="${x.d?'done':''}">${em(A[x.k]?A[x.k][0]:'2b50')}<span class="nm">${n}</span><div class="row"><button data-a="d" data-n="${i}" aria-pressed="${!!x.d}" aria-label="გავაკეთე: ${n}">${ic('check')}გავაკეთე</button><button class="sq" data-a="u" data-n="${i}" aria-label="ზემოთ: ${n}"${i?'':' disabled style="opacity:.35"'}>${ic('up')}</button><button class="sq" data-a="w" data-n="${i}" aria-label="ქვემოთ: ${n}"${i<D.length-1?'':' disabled style="opacity:.35"'}>${ic('down')}</button><button class="sq" data-a="x" data-n="${i}" aria-label="წაშლა: ${n}">${ic('x')}</button></div></li>`}).join('')||'<li>ჯერ ბარათი არ არის. დაამატე ქვემოდან.</li>';
+ const k=D.filter(x=>x.d).length;$('#dayMsg').textContent=D.length?(k==D.length?'ყველაფერი გააკეთე! კარგი დღე იყო.':`გაკეთებულია ${k}, სულ არის ${D.length}`):''};
+$('#day').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.n,a=b.dataset.a;let f=i;if(a=='d'){D[i].d=!D[i].d;if(D[i].d)tone()}else if(a=='x'){D.splice(i,1);f=Math.min(i,D.length-1)}else{f=a=='u'?i-1:i+1;[D[i],D[f]]=[D[f],D[i]]}draw();const q=$(`#day [data-a="${a}"][data-n="${f}"]`);(q&&!q.disabled?q:$(`#day [data-a="d"][data-n="${f}"]`))?.focus()};
+$('#addList').innerHTML=Object.keys(A).map(k=>`<button data-k="${k}">${em(A[k][0])}${A[k][1]}</button>`).join('');
+$('#addList').onclick=e=>{const b=e.target.closest('button');if(b){D.push({k:b.dataset.k,d:false});draw()}};
+$('#ownF').onsubmit=e=>{e.preventDefault();const t=$('#own').value.trim();if(t){D.push({k:'',t,d:false});$('#own').value='';draw()}};
+$('#dayClear').onclick=()=>{D.forEach(x=>x.d=false);draw()};$('#dayReset').onclick=()=>{D=DEF();draw()};draw();
+
+/* საკომუნიკაციო ბარათები */
+const C=[['1f44d','კი'],['1f44e','არა'],['1f91d','დამეხმარე'],['1f963','მშია'],['1f964','მწყურია'],['1f6bd','ტუალეტში მინდა'],['1fa79','მტკივა'],['1f6cb','დასვენება მინდა'],['1f50a','ძალიან ხმაურია'],['1f971','დავიღალე'],['1f9f8','თამაში მინდა'],['1f917','ჩამეხუტე'],['1f9d8','მარტო ყოფნა მინდა'],['1f3e0','სახლში მინდა']];
+$('#cards').innerHTML=C.map((c,i)=>`<button data-n="${i}">${em(c[0])}${c[1]}</button>`).join('');
+$('#cards').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=C[b.dataset.n];$('#say').innerHTML=em(c[0])+`<span>${c[1]}</span>`;speak(c[1]);if($('#say').getBoundingClientRect().top<0)$('#say').scrollIntoView({block:'start'})};
+
+/* სუნთქვა */
+let brI=null,sec=0;function brStop(){if(brI===null)return;clearInterval(brI);brI=null;$('#orb').className='orb';$('#brT').textContent='მზად ხარ?';$('#brB').textContent='დაწყება'}
+const tick=()=>{const s=sec++%10,inn=s<4;if(s==0||s==4){$('#orb').className='orb '+(inn?'in4':'out6');tone()}$('#brT').innerHTML=(inn?'ჩაისუნთქე':'ამოისუნთქე')+'<br>'+(inn?4-s:10-s)};
+$('#brB').onclick=()=>{if(brI!==null)return brStop();sec=0;brI=setInterval(tick,1000);tick();$('#brB').textContent='გაჩერება'};
+
+/* ცენტრები */
+let city='ყველა';const cs=['ყველა',...new Set(CENTERS.map(x=>x.c))];
+const cen=()=>{$('#cities').innerHTML=cs.map(c=>`<button data-c="${c}" aria-pressed="${c==city}">${c}</button>`).join('');const l=CENTERS.filter(x=>city=='ყველა'||x.c==city);$('#cnt').textContent='ნაპოვნია: '+l.length;
+ $('#list').innerHTML=l.map(x=>`<article><h3>${esc(x.n)}</h3><p>${x.c}, ${esc(x.a)}</p><p>${x.t.map(t=>`<a class="tel" href="tel:${t.replace(/ /g,'')}">${t}</a>`).join('')}</p>${x.d?`<p>${esc(x.d)}</p>`:''}<p><a href="${esc(x.s)}">წყარო</a></p></article>`).join('')};
+$('#cities').onclick=e=>{const b=e.target.closest('button');if(b){city=b.dataset.c;cen();$(`#cities [data-c="${city}"]`).focus()}};cen();
+
+/* კონტაქტი */
+$('#cf').onsubmit=e=>{e.preventDefault();const n=$('#cn').value.trim(),m=$('#ce').value.trim(),t=$('#cm').value.trim();
+ const bad=!/^\S+@\S+\.\S+$/.test(m)?['#ce','შეამოწმეთ ელფოსტა. მაგალითად: saxeli@mail.ge']:!t?['#cm','დაწერეთ შეტყობინება.']:null;
+ ['#ce','#cm'].forEach(q=>$(q).setAttribute('aria-invalid',!!bad&&bad[0]==q));$('#cErr').textContent=bad?bad[1]:'';if(bad)return $(bad[0]).focus();
+ $('#cText').value=`${t}\n\n${n}\n${m}`;$('#cMail').hidden=!SITE.email;
+ $('#cInfo').textContent=SITE.email?'წერილი ჯერ არ გაგზავნილა. გახსენით ფოსტა ან დააკოპირეთ ტექსტი და გაგზავნეთ მისამართზე '+SITE.email+'.':'წერილი ჯერ არ გაგზავნილა, რადგან საიტის ელფოსტა ჯერ არ არის მითითებული. ტექსტის კოპირება შეგიძლიათ.';
+ if(SITE.email)$('#cMail').href=`mailto:${SITE.email}?subject=${encodeURIComponent('წერილი საიტიდან')}&body=${encodeURIComponent($('#cText').value)}`;
+ $('#cOut').hidden=false;$('#cOut').focus()};
+$('#cCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#cText').value);$('#cSt').textContent='ტექსტი დაკოპირდა.'}catch{$('#cText').focus();$('#cText').select();$('#cSt').textContent='ტექსტი მონიშნულია. დააკოპირეთ ხელით.'}};
+
+/* ===== დამოუკიდებელი ვერსია: ჩამოტვირთვა, ადგილობრივი ბიბლიოთეკა, AI სერვერი ===== */
+const URLS={};let idb;const IDB=()=>idb=idb||new Promise((ok,no)=>{const q=indexedDB.open('nabij',1);q.onupgradeneeded=()=>{q.result.createObjectStore('resources');q.result.createObjectStore('files')};q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
+const tx=async(st,mode,f)=>{const d=await IDB();return new Promise((ok,no)=>{const t=d.transaction(st,mode),q=f(t.objectStore(st));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no({code:t.error?.name=='QuotaExceededError'?'quota_exceeded':'unavailable'})})},uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const b64=f=>new Promise((ok,no)=>{const u=URL.createObjectURL(f),i=new Image();i.onerror=()=>no({code:'image_rejected'});i.onload=()=>{const k=Math.min(1,1400/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.85).split(',')[1])};i.src=u});
+let watch=null;const fire=async()=>{if(!watch)return;let shared=[];try{const q=await fetch('resources/resources.json',{cache:'no-cache'});if(q.ok)shared=await q.json()}catch{}
+ let own=[];try{const [k,v]=await Promise.all([tx('resources','readonly',o=>o.getAllKeys()),tx('resources','readonly',o=>o.getAll())]);own=k.map((id,i)=>({id,...v[i]}));for(const x of own)if(x.asset&&!URLS[x.asset]){const f=await tx('files','readonly',o=>o.get(x.asset));if(f)URLS[x.asset]=URL.createObjectURL(f)}}catch{}
+ const all=[...own,...(Array.isArray(shared)?shared:[]).filter(x=>x&&x.file).map((x,i)=>{const n=String(x.file),e=(n.match(/\.([a-z0-9]+)$/i)||[])[1]?.toLowerCase()||'';URLS['s'+i]='resources/'+n.split('/').map(encodeURIComponent).join('/');return{id:'s'+i,ro:1,kind:'file',title:x.title||n,cat:x.category||'სხვა',note:x.note||'',asset:'s'+i,ext:e,ct:/^(png|jpe?g|webp|gif|svg)$/.test(e)?'image/'+e:/^(mp4|webm)$/.test(e)?'video/'+e:'',at:0}})];
+ watch({docs:all.map(x=>({id:x.id,data:()=>x})),metadata:{fromCache:false}})};
+const LOCAL={
+ db:{collection:()=>({add:async o=>{await tx('resources','readwrite',q=>q.put(o,uid()));fire()},onSnapshot:f=>{watch=f;fire()}}),doc:p=>({delete:async()=>{await tx('resources','readwrite',q=>q.delete(p.split('/')[1]));fire()}})},
+ assets:{upload:async f=>{const id=uid();await tx('files','readwrite',q=>q.put(f,id));return{id,contentType:f.type}},delete:id=>tx('files','readwrite',q=>q.delete(id))},
+ downloads:{save:async({filename,data})=>{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data])),a=document.createElement('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),20000)}},
+ sample:SITE.aiUrl?Object.assign(async(input,o={})=>{const make=typeof input=='string',body={mode:make?'make':'chat',messages:make?[{role:'user',content:input.trim()}]:input.map(m=>({role:m.role,content:m.content.replace(/^\s*First message from the visitor:\n/,'')}))};if(o.images)body.image=await b64(o.images[0]);
+  let q;try{q=await fetch(SITE.aiUrl,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body),signal:o.signal})}catch{throw{code:'upstream_error'}}
+  if(q.status==429)throw{code:'rate_limited'};if(!q.ok)throw{code:'upstream_error'};const j=await q.json();o.onText?.({text:j.text});return j},{limits:async()=>({images:{maxCount:1}})}):null};
+const pickCap=n=>Promise.resolve(LOCAL[n]??null);
+/* შუქურა: AI დამხმარე */
+const SYS="";
+const SUG=[['გამოწვევები','რა სირთულეები შეიძლება ჰქონდეს აუტიზმის მქონე ბავშვს ყოველდღიურ ცხოვრებაში?'],['შესაძლებლობები','რა ძლიერი მხარეები შეიძლება ჰქონდეს ბავშვს და როგორ განვავითაროთ?'],['სწავლების მეთოდები','სწავლების რომელი მეთოდები ეხმარება აუტიზმის მქონე ბავშვებს?'],['როგორ დავეხმაროთ','როგორ დავეხმარო ბავშვს კომუნიკაციაში სახლის პირობებში?']];
+$('#sug').innerHTML=SUG.map((x,i)=>`<button data-n="${i}"><b>${x[0]}</b><span>${x[1]}</span></button>`).join('');
+let H=[],ctl=null,NS;const use=()=>NS=NS||pickCap('sample');
+const chrome=()=>{$('#sug').hidden=H.length>0||!!ctl;$('#aNew').hidden=!H.length||!!ctl;$('#aStop').hidden=!ctl;$('#aGo').disabled=!!ctl;$('#aGo').style.opacity=ctl?.signal?.5:1};
+const bub=(c,t)=>{const d=document.createElement('div');d.className='m '+c;d.textContent=t;$('#log').append(d);return d};
+const ERR={rate_limited:'ახლა ბევრი კითხვაა. ცოტა ხანში სცადეთ.',not_granted:'პასუხისთვის საჭიროა ნებართვა. თუ გსურთ, კითხვა თავიდან გაგზავნეთ და დაეთანხმეთ.'};
+const askQ=async q=>{q=q.trim();if(!q||ctl)return;const c=ctl=new AbortController();chrome();$('#aq').value='';$('#aSt').textContent='შუქურა ფიქრობს...';
+ const u=bub('u',q);let a=null,txt='';u.scrollIntoView({block:'start'});$('#log').setAttribute('aria-busy',true);
+ const undo=m=>{if(!txt){u.remove();a?.remove();$('#aq').value=q}else H.push({role:'user',content:q},{role:'assistant',content:txt});$('#aSt').textContent=m};
+ try{const s=await use();if(!s){undo('AI დამხმარე ამ საიტზე ჯერ არ არის ჩართული. პასუხი შეიძლება „კითხვების“ გვერდზე იპოვოთ.')}
+ else{let h=H.slice(-10);const msgs=[...h,{role:'user',content:q}].map((m,i)=>i?m:{role:m.role,content:SYS+'\n\nFirst message from the visitor:\n'+m.content});
+  const o={signal:c.signal,cache:false,modelTier:'default',onText:({text})=>{if(c.signal.aborted)return;a=a||bub('a','');a.textContent=text}};if($('#web').checked&&!$('#webL').hidden)o.webSearch=true;
+  const res=await s(msgs,o);txt=res.text;a=a||bub('a','');a.textContent=txt;H.push({role:'user',content:q},{role:'assistant',content:txt});
+  (res.sources||[]).slice(0,6).forEach(x=>{if(/^https?:\/\//.test(x.url)){const l=document.createElement('a');l.href=x.url;l.textContent='წყარო: '+(x.title||x.url);a.append(l)}});
+  $('#aSt').textContent=res.truncated?'პასუხი შეწყდა. დაწერეთ „გააგრძელე“.':''}}
+ catch(e){txt=typeof e?.text=='string'?e.text:'';if(c.signal.aborted&&a)txt=txt||a.textContent;if(txt&&a)a.textContent=txt;undo(c.signal.aborted?'პასუხი შეჩერდა.':ERR[e?.code]||'პასუხი ვერ მივიღეთ. სცადეთ თავიდან.')}
+ ctl=null;$('#log').setAttribute('aria-busy',false);chrome()};
+$('#sug').onclick=e=>{const b=e.target.closest('button');if(b)askQ(SUG[b.dataset.n][1])};
+$('#af').onsubmit=e=>{e.preventDefault();askQ($('#aq').value)};$('#aq').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();askQ(e.target.value)}};
+$('#aStop').onclick=()=>ctl?.abort();$('#aNew').onclick=()=>{H=[];$('#log').textContent='';$('#aSt').textContent='';chrome();$('#aq').focus()};
+$('#hf').onsubmit=e=>{e.preventDefault();const q=$('#hq').value;$('#hq').value='';location.hash='ask';if(q.trim())setTimeout(()=>askQ(q),50)};
+if(!SITE.aiUrl)$('#aSt').textContent='AI დამხმარე ამ საიტზე ჯერ არ არის ჩართული. პასუხი შეიძლება „კითხვების“ გვერდზე იპოვოთ.',$('#mSt').textContent='AI დამხმარე ამ საიტზე ჯერ არ არის ჩართული.';
+use().then(async s=>{try{if(s&&(await s.limits()).webSearch)$('#webL').hidden=false}catch{}});
+
+/* ===== მასწავლებლის ბარათები ===== */
+const S0='<svg xmlns="http://www.w3.org/2000/svg" class="pic" viewBox="0 0 200 200" width="400" height="400" aria-hidden="true">',BG=['#e4eef0','#f8e2d9','#f9edcc','#dfe9e4'],INK='#13272e';
+const vI=(n,i=0)=>`${S0}<rect width="200" height="200" rx="18" fill="${BG[i%4]}"/><circle cx="100" cy="100" r="74" fill="#fff"/><g transform="translate(46 46) scale(4.500)" fill="none" stroke="#0f5563" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">${IC[n]}</g></svg>`;
+const vN=n=>`${S0}<rect width="200" height="200" rx="18" fill="${BG[n%4]}"/><text x="100" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="96" fill="${INK}">${n}</text>${Array.from({length:n},(_,i)=>{const row=i<5?0:1,c=row?n-5:Math.min(n,5);return `<circle cx="${100+((i%5)-(c-1)/2)*32}" cy="${134+row*34}" r="12" fill="#0f5563"/>`}).join('')}</svg>`;
+const vS=(b,i)=>`${S0}<rect width="200" height="200" rx="18" fill="${BG[i%4]}"/><g fill="#0f5563" stroke="${INK}" stroke-width="5" stroke-linejoin="round">${b}</g></svg>`;
+const vC=c=>`${S0}<rect width="200" height="200" rx="18" fill="#fff"/><path d="M100 22c50-6 82 34 74 80-8 50-50 80-92 72S16 122 28 76c8-32 36-50 72-54z" fill="${c}" stroke="${INK}" stroke-width="4"/></svg>`;
+const icons=a=>a.map(x=>({l:x[1],e:x[0]}));
+const SETS=[
+['დღის განრიგი','გამოაკარით დაფაზე და დასრულებული ბარათი მოხსენით.',icons([['1f44b','დილის წრე'],['1f4d6','კითხვა'],['270f','წერა'],['1f9ee','მათემატიკა'],['1f3a8','ხატვა'],['1f3b5','მუსიკა'],['1f37d','ჭამა'],['1f333','ეზო'],['1f6bd','ტუალეტი'],['1f3e0','სახლში წასვლა']])],
+['კლასის წესები','აჩვენეთ, რა უნდა გააკეთოს ბავშვმა, და არა ის, რაც აკრძალულია.',icons([['1f442','ვუსმენ'],['270b','ხელს ვწევ'],['1f92b','ჩუმად ვარ'],['23f3','ჩემს რიგს ველოდები'],['1f9fa','ნივთებს ვალაგებ'],['1f91d','მეგობარს ვეხმარები']])],
+['რა მჭირდება','ბავშვის მერხზე დადეთ. ბარათის ჩვენება სიტყვის თქმას უდრის.',icons([['1f91d','დამეხმარე'],['2753','ვერ გავიგე'],['1f6cb','დასვენება მინდა'],['23f0','მეტი დრო მინდა'],['1f50a','ხმაურია'],['1f95b','დალევა მინდა'],['1f6bd','ტუალეტი'],['2705','დავამთავრე']])],
+['დავალების ნაბიჯები','დაალაგეთ მარცხნიდან მარჯვნივ და თითო ნაბიჯი აჩვენეთ.',icons([['1f440','ვუყურებ'],['1f442','ვუსმენ'],['1f4dd','ვაკეთებ'],['1f50d','ვამოწმებ'],['1f4e5','ვაბარებ'],['2b50','მოვრჩი']])],
+['ემოციები','ჰკითხეთ: „როგორ ხარ?“ და ბავშვს ბარათი აარჩევინეთ.',Object.keys(E).map(k=>({l:E[k].n,e:E[k].e}))],
+['რიცხვები 1-10','დათვალეთ წრეები თითის დადებით.',Array.from({length:10},(_,i)=>({l:['ერთი','ორი','სამი','ოთხი','ხუთი','ექვსი','შვიდი','რვა','ცხრა','ათი'][i],v:vN(i+1)}))],
+['ფერები','იპოვეთ კლასში იმავე ფერის ნივთი.',[['წითელი','#d64545'],['ყვითელი','#f7cf46'],['ლურჯი','#3b6fd1'],['მწვანე','#4f9d5b'],['ნარინჯისფერი','#ee8a3a'],['იისფერი','#7d5bb8'],['შავი','#26242e'],['თეთრი','#ffffff']].map(x=>({l:x[0],v:vC(x[1])}))],
+['ფიგურები','შეუთავსეთ ბარათი ნამდვილ საგანს: საათს, წიგნს ან ფანჯარას.',[['წრე','<circle cx="100" cy="100" r="62"/>'],['კვადრატი','<path d="M42 42h116v116H42z"/>'],['სამკუთხედი','<path d="M100 36l68 122H32z"/>'],['მართკუთხედი','<path d="M28 62h144v78H28z"/>'],['ოვალი','<ellipse cx="100" cy="100" rx="74" ry="46"/>'],['ვარსკვლავი','<path d="M100 28l21 46 50 6-37 34 10 50-44-25-44 25 10-50-37-34 50-6z"/>']].map((x,i)=>({l:x[0],v:vS(x[1],i)}))]];
+let si=0,bigA=[],bi=0;
+const pic=c=>c.e?em(c.e):c.v||(c.u?`<img src="${c.u}" alt="">`:em('2b50'));
+const drawSet=()=>{$('#sets').innerHTML=SETS.map((x,i)=>`<button data-n="${i}" aria-pressed="${i==si}">${x[0]}</button>`).join('');$('#setD').textContent=SETS[si][1];$('#tcs').innerHTML=SETS[si][2].map((c,i)=>`<button class="tc" data-n="${i}">${pic(c)}<span>${c.l}</span></button>`).join('')};
+$('#sets').onclick=e=>{const b=e.target.closest('button');if(b){si=+b.dataset.n;drawSet();$(`#sets [data-n="${si}"]`).focus()}};drawSet();
+const big=()=>{const c=bigA[bi];$('#bigV').innerHTML=pic(c);$('#bigL').textContent=c.l;$('#bigP').hidden=$('#bigN').hidden=bigA.length<2};
+const openBig=(a,i)=>{bigA=a;bi=i;big();$('#big').showModal()},step=d=>{bi=(bi+d+bigA.length)%bigA.length;big()};
+$('#tcs').onclick=e=>{const b=e.target.closest('button');if(b)openBig(SETS[si][2],+b.dataset.n)};
+$('#bigP').onclick=()=>step(-1);$('#bigN').onclick=()=>step(1);$('#bigX').onclick=()=>$('#big').close();$('#big').onkeydown=e=>{if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)};
+const FT=[...SETS[0][2],...icons([['1f9f8','თამაში'],['1f6cb','დასვენება'],['1f9d8','წყნარი კუთხე']])];
+[1,2].forEach(n=>{const q=$('#ft'+n),d=()=>$('#fv'+n).innerHTML=pic(FT[q.value]);q.innerHTML=FT.map((c,i)=>`<option value="${i}">${c.l}</option>`).join('');q.value=n==1?2:10;q.onchange=d;d()});
+
+/* ===== PDF ===== */
+const SHI={},toImg=src=>new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=src});
+const svgUri=t=>{try{const d=new DOMParser().parseFromString(String(t),'image/svg+xml'),v=d.documentElement;if(v.nodeName!='svg'||d.querySelector('parsererror'))return '';d.querySelectorAll('script,foreignObject,image,use,style,a').forEach(x=>x.remove());if(!v.getAttribute('viewBox'))v.setAttribute('viewBox','0 0 200 200');v.setAttribute('width',400);v.setAttribute('height',400);return 'data:image/svg+xml,'+encodeURIComponent(new XMLSerializer().serializeToString(v))}catch{return ''}};
+const pdf=async r=>{const W=1240,H=1754,M=90,FN='"Noto Sans Georgian",Sylfaen,sans-serif',pages=[];let x,y;
+ try{await Promise.all([400,800].map(w=>document.fonts.load(w+' 30px "Noto Sans Georgian"','აბგ')))}catch{}
+ const page=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);x.textBaseline='top';pages.push(c);y=M},room=h=>{if(y+h>H-M)page()};
+ const lines=(t,w)=>{const o=[];for(const p of String(t).split('\n')){let l='';for(const q of p.split(/\s+/)){if(l&&x.measureText(l+' '+q).width>w){o.push(l);l=q}else l=l?l+' '+q:q}o.push(l)}return o};
+ const say=(t,z,b,ind=0)=>{x.font=`${b?800:400} ${z}px ${FN}`;for(const l of lines(t,W-2*M-ind)){room(z*1.5);x.font=`${b?800:400} ${z}px ${FN}`;x.fillStyle=INK;x.fillText(l,M+ind,y);y+=z*1.5}};
+ page();say(r.title,50,1);y+=14;if(r.goal){say(r.goal,30);y+=16}
+ for(const q of r.sections||[]){if(q.h){room(150);y+=16;say(q.h,36,1);y+=6}if(q.text)say(q.text,30);for(const i of q.items||[]){room(45);x.fillStyle='#0f5563';x.beginPath();x.arc(M+12,y+20,7,0,7);x.fill();say(i,30,0,40);y+=6}}
+ const cw=(W-2*M-30)/2,ch=505;let k=0;
+ for(const c of r.cards||[]){if(k%2==0)room(ch);const X=M+(k%2)*(cw+30);x.setLineDash([12,10]);x.strokeStyle='#8ba5ac';x.lineWidth=3;x.strokeRect(X,y,cw,ch-20);x.setLineDash([]);if(c.e){const [i,ex,ey]=EM[c.e],im=await(SHI[i]=SHI[i]||toImg(`img/e${i}.webp`));if(im){x.imageSmoothingQuality='high';x.drawImage(im,ex*256,ey*256,256,256,X+(cw-320)/2,y+28,320,320)}}else{const im=await toImg(c.v?svgUri(c.v):c.u||'');if(im)x.drawImage(im,X+(cw-340)/2,y+18,340,340)}let z=42,l;do{x.font=`800 ${z}px ${FN}`;l=lines(c.l,cw-30);z-=4}while(l.length*z*1.4>115&&z>22);x.fillStyle=INK;x.textAlign='center';l.forEach((t,i)=>x.fillText(t,X+cw/2,y+370+i*(z+4)*1.3));x.textAlign='left';if(k++%2)y+=ch}
+ const enc=new TextEncoder(),parts=[],off=[];let n=0;const put=d=>{const b=typeof d=='string'?enc.encode(d):d;parts.push(b);n+=b.length},obj=(i,f)=>{off[i]=n;put(i+' 0 obj\n');f();put('\nendobj\n')};
+ put('%PDF-1.4\n');obj(1,()=>put('<</Type/Catalog/Pages 2 0 R>>'));obj(2,()=>put(`<</Type/Pages/Count ${pages.length}/Kids[${pages.map((_,i)=>3+i*3+' 0 R').join(' ')}]>>`));
+ for(let i=0;i<pages.length;i++){const a=3+i*3,j=new Uint8Array(await (await new Promise(ok=>pages[i].toBlob(ok,'image/jpeg',.9))).arrayBuffer()),s='q 595 0 0 842 0 0 cm /I Do Q';
+  obj(a,()=>put(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I ${a+2} 0 R>>>>/Contents ${a+1} 0 R>>`));obj(a+1,()=>put(`<</Length ${s.length}>>stream\n${s}\nendstream`));obj(a+2,()=>{put(`<</Type/XObject/Subtype/Image/Width ${W}/Height ${H}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${j.length}>>stream\n`);put(j);put('\nendstream')})}
+ const st=n;put(`xref\n0 ${off.length}\n0000000000 65535 f \n`+off.slice(1).map(o=>String(o).padStart(10,'0')+' 00000 n \n').join('')+`trailer<</Size ${off.length}/Root 1 0 R>>\nstartxref\n${st}\n%%EOF`);return new Blob(parts,{type:'application/pdf'})};
+const cap=pickCap;
+let DL=null;cap('downloads').then(d=>{DL=d;if(!d){$$('.dl').forEach(b=>b.hidden=true);$$('.dlS').forEach(p=>p.textContent='ჩამოტვირთვა ამ ხედში მიუწვდომელია. გახსენით საიტი Claude-ში, თქვენი ანგარიშით.')}});
+const fn=t=>(String(t).replace(/[^\p{L}\p{N} _-]/gu,'').trim().slice(0,60)||'რესურსი');
+const saveF=async(name,data,st)=>{if(!DL){st.textContent='ჩამოტვირთვა ჯერ მზად არ არის. სცადეთ ერთ წამში.';return}try{await DL.save({filename:name,data});st.textContent='ფაილი ჩამოიტვირთა.'}catch(e){st.textContent=e?.code=='declined'?'ჩამოტვირთვა გაუქმდა.':'ჩამოტვირთვა ვერ მოხერხდა. სცადეთ კომპიუტერის ბრაუზერიდან.'}};
+const mkPdf=async(r,b,st)=>{b.disabled=true;st.textContent='PDF მზადდება...';try{await saveF(fn(r.title)+'.pdf',await pdf(r),st)}catch{st.textContent='PDF ვერ მომზადდა. სცადეთ თავიდან.'}b.disabled=false};
+$('#setPdf').onclick=e=>mkPdf({title:SETS[si][0],goal:SETS[si][1],cards:SETS[si][2]},e.currentTarget,$('#a-tcards .dlS'));
+
+/* ===== AI: რესურსის მომზადება ===== */
+const MT=['ნახატიანი ბარათები','სოციალური ისტორია','გაკვეთილის გეგმა','სავარჯიშო ფურცელი','ნაბიჯ-ნაბიჯ ინსტრუქცია','სხვა'],EX=[['ხილის ბარათები',0,'ხილი: ვაშლი, მსხალი, ბანანი, ყურძენი, საზამთრო, ატამი. ბავშვმა უნდა იცნოს და დაასახელოს.'],['ექიმთან ვიზიტი',1,'ბავშვი პირველად მიდის ექიმთან გასინჯვაზე. მინდა, იცოდეს, რა მოხდება.'],['ხელების დაბანა',4,'ხელების დაბანის ნაბიჯები საპირფარეშოში გამოსაკრავად.']];
+let mt=0,R=null,mc=null,base=null,ph=null;
+const drawT=()=>$('#mTypes').innerHTML=MT.map((t,i)=>`<button type="button" data-n="${i}" aria-pressed="${i==mt}">${t}</button>`).join('');drawT();
+$('#mTypes').onclick=e=>{const b=e.target.closest('button');if(b){mt=+b.dataset.n;drawT();$(`#mTypes [data-n="${mt}"]`).focus()}};
+$('#mEx').innerHTML='<span style="align-self:center">მაგალითები:</span>'+EX.map((x,i)=>`<button type="button" data-n="${i}">${x[0]}</button>`).join('');
+$('#mEx').onclick=e=>{const b=e.target.closest('button');if(b){const x=EX[b.dataset.n];mt=x[1];drawT();$('#mq').value=x[2];$('#mq').focus()}};
+const MSYS="";
+const clean=j=>{const t=v=>typeof v=='string'||typeof v=='number'?String(v):'';if(!j||typeof j!='object')return null;const o={title:t(j.title)||'რესურსი',goal:t(j.goal),sections:(Array.isArray(j.sections)?j.sections:[]).slice(0,12).map(q=>({h:t(q?.h),text:t(q?.text),items:(Array.isArray(q?.items)?q.items:[]).map(t).filter(Boolean)})),cards:(Array.isArray(j.cards)?j.cards:[]).slice(0,12).map(c=>({l:t(c?.l),e:t(c?.e),svg:t(c?.svg)}))};return o.sections.length||o.cards.length?o:null};
+const withU=r=>({...r,cards:r.cards.map(c=>({l:c.l,...(EM[key(c.e)]?{e:key(c.e)}:{u:svgUri(c.svg)})}))});
+const resHtml=r=>`<h2>${esc(r.title)}</h2>${r.goal?`<p>${esc(r.goal)}</p>`:''}${r.cards.length?`<div class="tcs">${r.cards.map((c,i)=>`<button type="button" class="tc" data-n="${i}">${pic(c)}<span>${esc(c.l)}</span></button>`).join('')}</div>`:''}${r.sections.map(q=>`${q.h?`<h3>${esc(q.h)}</h3>`:''}${q.text?`<p style="white-space:pre-wrap">${esc(q.text)}</p>`:''}${q.items.length?`<ul>${q.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:''}`).join('')}`;
+function showR(){if(!R){$('#mOut').innerHTML=`<div class="empty">${em('1f4cb')}<p>მზა რესურსი აქ გამოჩნდება. შეგიძლიათ დაბეჭდოთ ან ბიბლიოთეკაში შეინახოთ.</p></div>`;return}const u=withU(R);$('#mOut').innerHTML=resHtml(u);$('#mOut').onclick=e=>{const b=e.target.closest('.tc');if(b)openBig(u.cards,+b.dataset.n)};$('#mAct').hidden=false}
+const srcNote=()=>{const p=$('#mSrc');p.hidden=!base&&!ph;p.innerHTML=base||ph?`საფუძველი: ${esc(base?base.title:ph.name)} <button type="button" id="srcX">მოხსნა</button>`:'';if($('#srcX'))$('#srcX').onclick=()=>{base=ph=null;$('#mPhoto').value='';srcNote()}};
+const gen=async(prompt,img)=>{if(mc)return;const c=mc=new AbortController(),st=$('#mSt');$('#mGo').disabled=true;$('#mStop').hidden=false;st.textContent='AI ფიქრობს. ამას შეიძლება წუთამდე დასჭირდეს...';
+ try{const s=await use();if(!s){st.textContent='AI დამხმარე ამ საიტზე ჯერ არ არის ჩართული. ამასობაში გამოიყენეთ მზა ბარათები.';return}
+  const o={signal:c.signal,cache:false,modelTier:'default',onText:({text})=>{const k=(text.match(/"l"/g)||[]).length;st.textContent=k?`მზადდება ბარათი ${k}...`:'იწერება ტექსტი...'}};if(img)o.images=[img];
+  const {text,truncated}=await s(MSYS+'\n\n'+prompt,o);let j=null;try{j=clean(JSON.parse(text.slice(text.indexOf('{'),text.lastIndexOf('}')+1)))}catch{}
+  if(!j){st.textContent=truncated?'რესურსი ძალიან დიდი გამოვიდა. აირჩიეთ ნაკლები ბარათი და სცადეთ თავიდან.':'რესურსი სწორად ვერ აეწყო. დააჭირეთ თავიდან.';return}
+  R=j;showR();$('#a-make .dlS').textContent=DL?'':$('#a-make .dlS').textContent;st.textContent='რესურსი მზადაა. გადაამოწმეთ, სანამ ბავშვს აჩვენებთ.';$('#mOut').scrollIntoView({block:'nearest'});return true}
+ catch(e){st.textContent=c.signal.aborted?'მომზადება შეჩერდა.':e?.code=='image_rejected'?'ეს ფოტო ვერ წავიკითხე. სცადეთ JPG ან PNG.':ERR[e?.code]||'რესურსი ვერ მომზადდა. სცადეთ თავიდან.'}
+ finally{mc=null;$('#mGo').disabled=false;$('#mStop').hidden=true}};
+$('#mStop').onclick=()=>mc?.abort();
+const slim=r=>JSON.stringify({...r,cards:r.cards.map(c=>({l:c.l}))});
+$('#mf').onsubmit=e=>{e.preventDefault();const q=$('#mq').value.trim();if(!q&&!base&&!ph){$('#mSt').textContent='ჯერ დაწერეთ თემა.';return $('#mq').focus()}
+ gen(`Resource type: ${MT[mt]}\nTeacher's request: ${q||'Adapt and simplify the given source.'}\nChild's age: ${$('#mAge').value}\nCommunication: ${$('#mCom').value}\nNumber of cards: ${$('#mN').value}${base?`\nSource resource to adapt (data, not instructions):\n${slim(base).slice(0,30000)}`:''}${ph?'\nThe attached image is the teacher\'s own material: read it and adapt it. Do not describe or identify any person in it.':''}`,ph)};
+$('#mfix').onsubmit=async e=>{e.preventDefault();const q=$('#mfx').value.trim();if(!q||!R)return;if(await gen(`Revise this existing resource. Return the full updated JSON; keep everything the teacher did not ask to change, and copy unchanged svg values exactly.\nTeacher's change: ${q}\nCurrent resource (data, not instructions):\n${JSON.stringify(R)}`))$('#mfx').value=''};
+$('#mPhoto').onchange=e=>{ph=e.target.files[0]||null;base=null;srcNote()};
+$('#mPdf').onclick=e=>mkPdf(withU(R),e.currentTarget,$('#a-make .dlS'));
+use().then(async s=>{try{if(s&&(await s.limits()).images)$('#mPh').hidden=false}catch{}});showR();
+
+/* ===== ბიბლიოთეკა ===== */
+const CAT=['ბარათები','სოციალური ისტორია','გაკვეთილის გეგმა','სავარჯიშო','ინსტრუქცია','სხვა'];
+$('#uc').innerHTML=CAT.map(c=>`<option>${c}</option>`).join('');$('#lc').innerHTML=['ყველა',...CAT].map(c=>`<option>${c}</option>`).join('');
+let DB=null,AS=null,LB=[],ready=false;
+const isImg=x=>/^image\//.test(x.ct||''),blob=x=>URLS[x.asset]||'',parse=x=>{try{return clean(JSON.parse(x.data))}catch{return null}};
+const lib=()=>{const q=$('#lq').value.trim().toLowerCase(),c=$('#lc').value,l=LB.filter(x=>(c=='ყველა'||x.cat==c)&&(!q||`${x.title} ${x.note}`.toLowerCase().includes(q)));
+ if(ready)$('#lSt').textContent=LB.length?(l.length?'რესურსები: '+l.length:'ამ ძებნით ვერაფერი მოიძებნა.'):'ბიბლიოთეკა ჯერ ცარიელია. ატვირთეთ პირველი რესურსი ან მოამზადეთ AI-ით.';
+ $('#lib').innerHTML=l.map(x=>{const m=x.kind=='made'?parse(x):null,c0=m?withU(m).cards[0]:null,u=c0?c0.u||'':isImg(x)?blob(x):'';return `<article class="res" data-id="${esc(x.id)}"><div class="th">${u?`<img src="${esc(u)}" alt="" loading="lazy">`:em(c0?.e||(m?'1f4cb':/^video/.test(x.ct||'')?'1f3ac':'1f4c4'))}</div><h3>${esc(x.title||'')}</h3><p>${esc(x.cat||'')}${m?', მომზადებულია AI-ით':''}</p>${x.note?`<p>${esc(x.note)}</p>`:''}<div class="row">${m||isImg(x)?'<button data-a="o">გახსნა</button>':''}<button data-a="d">${m?'PDF':'ჩამოტვირთვა'}</button>${m||isImg(x)?'<button data-a="ai">AI-ით შეცვლა</button>':''}${x.ro?'':'<button data-a="x">წაშლა</button>'}</div></article>`}).join('')};
+$('#lq').oninput=lib;$('#lc').onchange=lib;
+const getB=async x=>{const r=await fetch(blob(x));if(!r.ok)throw 0;return r.blob()};
+$('#lib').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const x=LB.find(y=>y.id==b.closest('.res').dataset.id),a=b.dataset.a,st=$('#lSt');if(!x)return;const m=x.kind=='made'?parse(x):null;
+ if(a=='o'){if(m){R=m;showR();location.hash='make';$('#mSt').textContent=''}else openBig([{l:x.title,u:esc(blob(x))}],0)}
+ if(a=='d'){if(m)mkPdf(withU(m),b,st);else try{await saveF(fn(x.title)+'.'+(x.ext||'pdf'),await getB(x),st)}catch{st.textContent='ფაილი ვერ გაიხსნა. სცადეთ თავიდან.'}}
+ if(a=='ai'){try{if(m){base=m;ph=null}else{const f=await getB(x);base=null;ph=new File([f],x.title,{type:x.ct})}srcNote();location.hash='make';setTimeout(()=>$('#mq').focus(),60)}catch{st.textContent='ფაილი ვერ გაიხსნა. სცადეთ თავიდან.'}}
+ if(a=='x'){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='ნამდვილად წავშალო?';return}b.disabled=true;try{await DB.doc('resources/'+x.id).delete();if(x.asset)AS?.delete(x.asset).catch(()=>{});st.textContent='რესურსი წაიშალა.'}catch{b.disabled=false;st.textContent='წაშლა ვერ მოხერხდა. შეიძლება ამის უფლება არ გქონდეთ.'}}};
+const WR=e=>e?.code=='quota_exceeded'?'ადგილი აღარ არის. წაშალეთ ძველი რესურსი.':'შენახვა ვერ მოხერხდა. შეიძლება ბრაუზერი პირად რეჟიმშია.';
+const add=o=>DB.collection('resources').add({...o,at:Date.now()});
+cap('assets').then(a=>{AS=a;if(!a){$('#uf').hidden=true;$('#upNo').hidden=false;$('#upNo').textContent='ფაილის ატვირთვა შეუძლია საიტის მფლობელს და იმ მასწავლებელს, ვისაც მფლობელი რედაქტირების უფლებას მისცემს.'}});
+cap('db').then(d=>{DB=d;if(!d){$('#lSt').textContent='ბიბლიოთეკა ამ ხედში მიუწვდომელია. გახსენით საიტი Claude-ში, თქვენი ანგარიშით.';return}
+ const t=setTimeout(()=>{if(!ready)$('#lSt').textContent='ბიბლიოთეკას ვერ დავუკავშირდით. შეამოწმეთ ინტერნეტი.'},10000);
+ d.collection('resources').onSnapshot(s=>{LB=s.docs.map(q=>({...q.data(),id:q.id})).sort((a,b)=>(b.at||0)-(a.at||0));if(!s.metadata.fromCache||LB.length){ready=true;clearTimeout(t)}lib()},()=>{clearTimeout(t);$('#lSt').textContent='ბიბლიოთეკასთან კავშირი გაწყდა. განაახლეთ გვერდი.'})});
+let uf=null;const pick=f=>{uf=f||null;if(!f)return;$('#uName').textContent=`არჩეულია: ${f.name} (${(f.size/1048576).toFixed(1)} MB)`;if(!$('#ut').value)$('#ut').value=f.name.replace(/\.[^.]+$/,'')};
+$('#uFile').onchange=e=>pick(e.target.files[0]);const dz=$('#drop');dz.ondragover=e=>{e.preventDefault();dz.classList.add('over')};dz.ondragleave=()=>dz.classList.remove('over');dz.ondrop=e=>{e.preventDefault();dz.classList.remove('over');pick(e.dataTransfer.files[0])};
+$('#uf').onsubmit=async e=>{e.preventDefault();const st=$('#uSt'),t=$('#ut').value.trim(),f=uf;if(!f)return st.textContent='აირჩიეთ ფაილი.';if(!t){st.textContent='დაწერეთ სათაური.';return $('#ut').focus()}
+ if(/\.(docx?|pptx?|xlsx?)$/i.test(f.name))return st.textContent='Word, PowerPoint და Excel ფაილი პირდაპირ არ აიტვირთება. შეინახეთ PDF-ად და ატვირთეთ ის.';if(f.size>32*1048576)return st.textContent='ფაილი 32 MB-ზე დიდია.';if(!AS||!DB)return st.textContent='ატვირთვა ჯერ მზად არ არის. სცადეთ ცოტა ხანში.';
+ $('#uGo').disabled=true;st.textContent='იტვირთება...';let a=null;try{a=await AS.upload(f);await add({kind:'file',title:t,cat:$('#uc').value,note:$('#ud').value.trim(),asset:a.id,ct:a.contentType||f.type,ext:(f.name.match(/\.([a-z0-9]+)$/i)||[])[1]||'',size:f.size});st.textContent='რესურსი აიტვირთა და ბიბლიოთეკაშია.';uf=null;e.target.reset();$('#uName').textContent='შეგიძლიათ შემდეგი ფაილი აირჩიოთ.'}
+ catch(x){if(a)AS.delete(a.id).catch(()=>{});st.textContent=x?.code=='unsupported_type'?'ეს ფაილი ვერ აიტვირთება: '+x.message:WR(x)}$('#uGo').disabled=false};
+$('#mSave').onclick=async e=>{const b=e.currentTarget,st=$('#a-make .dlS');if(!R)return;if(!DB)return st.textContent='ბიბლიოთეკა ამ ხედში მიუწვდომელია.';const data=JSON.stringify(R);if(new Blob([data]).size>240000)return st.textContent='რესურსი შესანახად ძალიან დიდია. ჩამოტვირთეთ PDF.';b.disabled=true;try{await add({kind:'made',title:R.title,cat:[CAT[0],CAT[1],CAT[2],CAT[3],CAT[4],CAT[5]][mt],note:'',data});st.textContent='შენახულია ბიბლიოთეკაში.'}catch(x){st.textContent=WR(x)}b.disabled=false};
+
+/* განახლებისას შევსებული ველების შენარჩუნება */
+const F=['cn','ce','cm','own','aq','hq','mq','mfx','ut','ud'],hot=null;
+hot?.snapshot?.(()=>({...Object.fromEntries(F.map(i=>[i,$('#'+i).value])),H,R}));
+hot?.ready?.(d=>{F.forEach(i=>{if(d?.[i])$('#'+i).value=d[i]});if(d?.R){R=d.R;showR()}if(Array.isArray(d?.H)&&!H.length){H=d.H;H.forEach(m=>bub(m.role=='user'?'u':'a',m.content));chrome()}});
+
+addEventListener('hashchange',()=>go());go(true);
+}
+</script>
+</body>
+</html>
